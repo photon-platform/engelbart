@@ -1,0 +1,54 @@
+{
+  "terms": [
+    {
+      "id": "h-lam-t",
+      "term": "H-LAM/T System",
+      "definition": "Human using Language, Artifacts, Methodology, in which he is Trained—Engelbart's 1962 cybernetic whole-system model of intellectual effectiveness."
+    },
+    {
+      "id": "clerk",
+      "term": "Clerk",
+      "definition": "Engelbart's 1962 name ([1a11]) for the interactive computer partner assisting an augmented architect or problem-solver with views, calculations, and linked specifications."
+    },
+    {
+      "id": "process-hierarchy",
+      "term": "Process & Repertoire Hierarchy",
+      "definition": "The layered composition of elementary human and artifact sub-processes into higher-order composite intellectual capabilities."
+    },
+    {
+      "id": "executive-capability",
+      "term": "Executive Capability",
+      "definition": "The higher-order methodological skill ([2a17]) of planning, selecting, sequencing, and supervising sub-process capabilities across an H-LAM/T repertoire."
+    },
+    {
+      "id": "nls",
+      "term": "NLS (oN-Line System)",
+      "definition": "Interactive structured hypertext, outlining, telecollaboration, and journal workshop built at SRI ARC (1965–1977), later commercialized as AUGMENT."
+    },
+    {
+      "id": "viewspecs",
+      "term": "Viewspecs",
+      "definition": "Terse display-control codes in NLS/AUGMENT that dynamically filter statement hierarchy depth, lines per statement, and numbering without altering underlying content."
+    },
+    {
+      "id": "purple-numbers",
+      "term": "Purple Numbers",
+      "definition": "Visible, granular hierarchical paragraph/statement anchors (e.g. #1a11) exposing NLS statement-level addressability on the World Wide Web."
+    },
+    {
+      "id": "abc-model",
+      "term": "ABC Model",
+      "definition": "Organizational bootstrapping model distinguishing A-Activity (core work), B-Activity (improving A-processes), and C-Activity (improving the capability to improve)."
+    },
+    {
+      "id": "codiak",
+      "term": "CoDIAK",
+      "definition": "Concurrent Development, Integration, and Application of Knowledge within a shared Dynamic Knowledge Repository (DKR)."
+    },
+    {
+      "id": "ohs",
+      "term": "Open Hyperdocument System (OHS)",
+      "definition": "Engelbart's 1990s–2000s architecture for interoperable, statement-addressed, view-filtered hyperdocuments with persistent links and backlink catalogs."
+    }
+  ]
+}

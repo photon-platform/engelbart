@@ -1,0 +1,1676 @@
+{
+  "source": "https://www.dougengelbart.org/",
+  "page_count": 167,
+  "pages": [
+    {
+      "slug": "doug-engelbart-institute",
+      "title": "Doug Engelbart Institute",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/index.html",
+      "sha256": "a371213e34c71afe09030b1a895af6f97055b88f6fa04f155988411a899a4e5d",
+      "size_bytes": 99520,
+      "statement_count": 8
+    },
+    {
+      "slug": "our-mission",
+      "title": "Our Mission",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/About-Us",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/About-Us.html",
+      "sha256": "82e6938c17493f1d5169d74d386a41ffa13c44ba11b40e21ea265da977875eb2",
+      "size_bytes": 27345,
+      "statement_count": 5
+    },
+    {
+      "slug": "the-doug-engelbart-archive",
+      "title": "The Doug Engelbart Archive",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/Archive",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Archive.html",
+      "sha256": "d7762aa13fc801bb70bd134cb0b0b7f4194d4eaed0904e33bd9e8adc6b523f23",
+      "size_bytes": 76537,
+      "statement_count": 59
+    },
+    {
+      "slug": "honors-awarded-to-doug-engelbart",
+      "title": "Honors Awarded to Doug Engelbart",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/Awards",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Awards.html",
+      "sha256": "c7ff26ae8dfe809738988039f8797aac5b4afc1d8b48e9cbdf9874734897a7a9",
+      "size_bytes": 152797,
+      "statement_count": 68
+    },
+    {
+      "slug": "historic-events",
+      "title": "HIstoric Events",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/Events",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Events.html",
+      "sha256": "63e75f3695c286dafb748cade939fec413a8dc9a82c7959cb7246e34f039b8b7",
+      "size_bytes": 54945,
+      "statement_count": 24
+    },
+    {
+      "slug": "historic-firsts",
+      "title": "Historic Firsts",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/Firsts",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Firsts.html",
+      "sha256": "705766a3f825518ea56700859361c0ec1f11c61f00d83a72583840dabb781cde",
+      "size_bytes": 43072,
+      "statement_count": 4
+    },
+    {
+      "slug": "hyperscope",
+      "title": "HyperScope",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/Hyperscope",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Hyperscope.html",
+      "sha256": "1b459c7362ffec65a9906771005f52574fd9ce75f077255570d4952f3d5c5540",
+      "size_bytes": 41182,
+      "statement_count": 21
+    },
+    {
+      "slug": "join-us",
+      "title": "Join-Us",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/Join-Us",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Join-Us.html",
+      "sha256": "f427f82f7b1b76f4c5df1e4cdc0eb2643a1ba100437204c1e72e7700dc4ec0c1",
+      "size_bytes": 34293,
+      "statement_count": 10
+    },
+    {
+      "slug": "a-tech-roadmap",
+      "title": "A Tech Roadmap",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/OHS",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/OHS.html",
+      "sha256": "777ac71163195c57fbe8c79d2870827edb75001bb9722b4031d12377ed081eb3",
+      "size_bytes": 75593,
+      "statement_count": 53
+    },
+    {
+      "slug": "on-exhibit-smithsonian",
+      "title": "On Exhibit:Smithsonian",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/On-Exhibit",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/On-Exhibit.html",
+      "sha256": "8704eddaea109384d6ae7dd4f6792d22bfd31a461882e0f314e86744f3f0e17d",
+      "size_bytes": 64746,
+      "statement_count": 11
+    },
+    {
+      "slug": "oral-histories",
+      "title": "Oral Histories",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/Oral-Histories",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Oral-Histories.html",
+      "sha256": "d09dcbeb32d1fd984647722557c9e48a966e023a16ebb2c4ad51dc0cc41fe1ab",
+      "size_bytes": 76537,
+      "statement_count": 59
+    },
+    {
+      "slug": "a-bootstrap-paradigm-map",
+      "title": "A Bootstrap 'Paradigm Map'",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/Paradigm-Map",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Paradigm-Map.html",
+      "sha256": "76eb68ff534ea453a9550debc4e03975def2f9bb4933078a473f8c5b5d2e4e9b",
+      "size_bytes": 39562,
+      "statement_count": 6
+    },
+    {
+      "slug": "a-pivotal-strategy",
+      "title": "A Pivotal Strategy",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/Strategy",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Strategy.html",
+      "sha256": "9a563e4264724061e6890319b9683fb2a9e3d88de0dcf29b37d5807d1132a5ae",
+      "size_bytes": 79843,
+      "statement_count": 10
+    },
+    {
+      "slug": "a-brilliant-future",
+      "title": "A Brilliant Future",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/Vision",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/Vision.html",
+      "sha256": "71b20693ae0bb5df96b9692dd25d16511f0f4d93fd6481896deaaabae53d300d",
+      "size_bytes": 32300,
+      "statement_count": 7
+    },
+    {
+      "slug": "about-augment",
+      "title": "about-augment",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/about/augment.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/augment.html",
+      "sha256": "c30df4dc1e64c0fa9cd51e11a4c1807051a95b86b353d122625669d010782fd9",
+      "size_bytes": 48788,
+      "statement_count": 35
+    },
+    {
+      "slug": "short-list-of-arc-reports-and-proposals",
+      "title": "Short list of ARC Reports and Proposals",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/about/bibliography.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/bibliography.html",
+      "sha256": "ae27b1fbbb3c5fde3463bd4ff1542c9403e7ed247103ba393b55061605dd8044",
+      "size_bytes": 78405,
+      "statement_count": 84
+    },
+    {
+      "slug": "dce-bio",
+      "title": "dce-bio",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/about/dce-bio.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/dce-bio.html",
+      "sha256": "9f6ee2f5cd12834928f889bd6353c7b307adcbf5d6af12e503554f781035c4d9",
+      "size_bytes": 33291,
+      "statement_count": 20
+    },
+    {
+      "slug": "hyperscope-1-0",
+      "title": "HyperScope 1.0",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/about/hyperscope1.0.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/hyperscope1.0.html",
+      "sha256": "e9fa8dc95944fd46c90a8992933578dd96fc00a53b9774a11390d7fef30d4714",
+      "size_bytes": 36601,
+      "statement_count": 27
+    },
+    {
+      "slug": "hyperscope-2-0",
+      "title": "HyperScope 2.0",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/about/hyperscope2.0.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/hyperscope2.0.html",
+      "sha256": "8f7990f3e141f2e55db592db7db931b547f49a588977c8acbfefc5ed5a914d46",
+      "size_bytes": 41182,
+      "statement_count": 21
+    },
+    {
+      "slug": "about-ohs",
+      "title": "About OHS",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/about/ohs.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/ohs.html",
+      "sha256": "a0f20eb0d7089cd623f9f804bbeaba3e99fff6e28303491c9277433d7b039468",
+      "size_bytes": 75593,
+      "statement_count": 53
+    },
+    {
+      "slug": "learn-more",
+      "title": "Learn more",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/about/website.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/about/website.html",
+      "sha256": "9136856601f41b551b335d5f8386e79eb0d61e8207476f4da1933025254300d2",
+      "size_bytes": 41245,
+      "statement_count": 22
+    },
+    {
+      "slug": "early-institute-homepages",
+      "title": "Early Institute Homepages",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/archives/websites-wayback.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/archives/websites-wayback.html",
+      "sha256": "7fb5543ed9569eae751d5892d2abe9a820affb259412c47a5936ae29ec383712",
+      "size_bytes": 27954,
+      "statement_count": 4
+    },
+    {
+      "slug": "engelbart-s-colloquium-at-stanford",
+      "title": "Engelbart's Colloquium at Stanford",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/colloquium/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/colloquium/index.html",
+      "sha256": "d4614111bd73f61a71fa0de7bfd26a84ac21bbab2f0238e794719386b107d8e5",
+      "size_bytes": 15212,
+      "statement_count": 6
+    },
+    {
+      "slug": "our-mission-2",
+      "title": "Our Mission",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/102/111/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/102/111/index.html",
+      "sha256": "7749507a068329a33e65ee65bbf0a8d309555adee65301704193f19a63a31506",
+      "size_bytes": 36073,
+      "statement_count": 25
+    },
+    {
+      "slug": "top",
+      "title": "[Top]",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/107/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/107/index.html",
+      "sha256": "d1e27581b9ac7f42383571192bd851e2abefe3e43418da0519aba555e439f109",
+      "size_bytes": 90797,
+      "statement_count": 91
+    },
+    {
+      "slug": "html",
+      "title": "HTML",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/129",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/129.html",
+      "sha256": "c71ccd0885f028fe722a62a09b151d4bf6b12dd37300d420648aa8f296a6cac1",
+      "size_bytes": 108440,
+      "statement_count": 53
+    },
+    {
+      "slug": "augment-applications-and-features",
+      "title": "AUGMENT Applications and Features",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/129/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/129/index.html",
+      "sha256": "7c417bcd8901c90ce0472730f0124c3680ef38ca8d665d8408d314badd628638",
+      "size_bytes": 108440,
+      "statement_count": 53
+    },
+    {
+      "slug": "about-a-world-wide-open-hyperdoc-system-ohs",
+      "title": "About a world-wide Open Hyperdoc System (\"OHS\")",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/156/387/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/156/387/index.html",
+      "sha256": "8e4c82e0c23e07c42922e6a2e7155c58910824fb25f34c090315f6f78d0a9081",
+      "size_bytes": 79520,
+      "statement_count": 53
+    },
+    {
+      "slug": "tech-roadmap",
+      "title": "Tech Roadmap",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/156/504/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/156/504/index.html",
+      "sha256": "daa006b21340cc9cd314c2632a1c3bcfd013de0ec619b245687b77bd38f74835",
+      "size_bytes": 79520,
+      "statement_count": 53
+    },
+    {
+      "slug": "a-tech-roadmap-2",
+      "title": "A Tech Roadmap",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/156/536/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/156/536/index.html",
+      "sha256": "bfbbb32a467bf9134344e0e0463ae8615de58a544acc8ea9026b37cef6583a24",
+      "size_bytes": 77496,
+      "statement_count": 53
+    },
+    {
+      "slug": "video-collection",
+      "title": "Video Collection",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/161/127/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/161/127/index.html",
+      "sha256": "d4e24f759c523b3952d5991711c6b97af14b0b1ead1cfaa5bc6fc9ae08cd25db",
+      "size_bytes": 55279,
+      "statement_count": 27
+    },
+    {
+      "slug": "papers",
+      "title": "Papers",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/163/124/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/163/124/index.html",
+      "sha256": "e0c2fba725d7fd4873dd965fd9124472d7486b4ce9fa266f87d168b0906dd80b",
+      "size_bytes": 81888,
+      "statement_count": 84
+    },
+    {
+      "slug": "more-pubs",
+      "title": "More Pubs",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/164/314/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/164/314/index.html",
+      "sha256": "267187386d3bde6ff4ad450d9db8bb0ab80e01c9b86281ac78f8fb458ab236ee",
+      "size_bytes": 68858,
+      "statement_count": 79
+    },
+    {
+      "slug": "papers-2",
+      "title": "Papers",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/164/523/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/164/523/index.html",
+      "sha256": "3b7a9b2c6e69e9183c12ea6466587bfd64e2f91ddd293d7f0cec40ffca5007bb",
+      "size_bytes": 67473,
+      "statement_count": 79
+    },
+    {
+      "slug": "just-for-kids",
+      "title": "Just For Kids",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/166/103/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/166/103/index.html",
+      "sha256": "afd1bf510b3dbce42bd9f0eb9dbc8009af69038aa8c2a249318e93b5cc2f06e2",
+      "size_bytes": 51451,
+      "statement_count": 13
+    },
+    {
+      "slug": "about-ciq",
+      "title": "About CIQ",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/172/130/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/172/130/index.html",
+      "sha256": "2727ca8d78ace697a5b1b389770d93e167ec1cbc6b0862be88c041300d710bca",
+      "size_bytes": 46361,
+      "statement_count": 19
+    },
+    {
+      "slug": "collective-iq",
+      "title": "Collective IQ",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/172/502/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/172/502/index.html",
+      "sha256": "17fc00622ee693512cd9fd07178edb598d77a3cee13225a8db499644245c6117",
+      "size_bytes": 46361,
+      "statement_count": 19
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/176/140/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/176/140/index.html",
+      "sha256": "425b52cddcc3ffdbd590b8b43ad59d2c8ded4957e4a64bf2001cefbb7a5e90cf",
+      "size_bytes": 28536,
+      "statement_count": 5
+    },
+    {
+      "slug": "what-we-do",
+      "title": "What We Do",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/176/141/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/176/141/index.html",
+      "sha256": "c0cb233a0f6458f76c0e1ce3c8688185977998f487f14d789a86c1911817bd2b",
+      "size_bytes": 29231,
+      "statement_count": 5
+    },
+    {
+      "slug": "what-we-do-2",
+      "title": "What We Do",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/176/501/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/176/501/index.html",
+      "sha256": "bdaf5e47f323c96dd64dfd2ca5088e081e20f9b83ce9f14827c739b5f71a7a19",
+      "size_bytes": 28723,
+      "statement_count": 5
+    },
+    {
+      "slug": "overview",
+      "title": "Overview",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/176/514/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/176/514/index.html",
+      "sha256": "a2bb3f07be161a0474a7781f870fcf34aeab0b753a5c820f25672e09590abfe4",
+      "size_bytes": 29231,
+      "statement_count": 5
+    },
+    {
+      "slug": "meet-the-director",
+      "title": "Meet the Director",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/178/282/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/178/282/index.html",
+      "sha256": "b5f44fe41d5c6cd67350d4e7cf2994c8c5ce31293e37b6f71d14548ffbc3a744",
+      "size_bytes": 37638,
+      "statement_count": 11
+    },
+    {
+      "slug": "a-lifetime-pursuit",
+      "title": "A Lifetime Pursuit",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/183/153/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/183/153/index.html",
+      "sha256": "2ce19b024ea61146725b374e7e5917db33e932f9ea76a22b57a5c09de6ebb78e",
+      "size_bytes": 79656,
+      "statement_count": 70
+    },
+    {
+      "slug": "abc-multipliers",
+      "title": "ABC Multipliers",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/187/272/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/187/272/index.html",
+      "sha256": "01ef38d14883e337f88e6d024009681b6f8a6a40c693ee92e4c90070c7981fae",
+      "size_bytes": 39799,
+      "statement_count": 15
+    },
+    {
+      "slug": "a-multiplier-effect",
+      "title": "A Multiplier Effect",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/187/545/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/187/545/index.html",
+      "sha256": "e18e79b72e0b48e8ef7bb6638cc15555f8f13bbbd43a4bb4d384afd1b9747f65",
+      "size_bytes": 39592,
+      "statement_count": 15
+    },
+    {
+      "slug": "our-history",
+      "title": "Our History",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/188/317/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/188/317/index.html",
+      "sha256": "fc73769409582058e249325592319ab336fe3795357f36fbacdf3aecbb393be6",
+      "size_bytes": 25891,
+      "statement_count": 0
+    },
+    {
+      "slug": "dkrs-codiak",
+      "title": "DKRs & CoDIAK",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/190/163/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/190/163/index.html",
+      "sha256": "1753e0a8cb667f2129c7487cb43b83e2e5b7c5a1cefe3d968d638817f91a570a",
+      "size_bytes": 37898,
+      "statement_count": 13
+    },
+    {
+      "slug": "forming-nics",
+      "title": "Forming \"NICs\"",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/191/268/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/191/268/index.html",
+      "sha256": "aa85c46372478cd500135c929b8e1859b78af8fed5378289cc924d47035e456e",
+      "size_bytes": 48472,
+      "statement_count": 34
+    },
+    {
+      "slug": "about-nics",
+      "title": "About \"NICs\"",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/191/543/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/191/543/index.html",
+      "sha256": "c7af78742c3f96ca9035436d2ee4a3986bee87a9eb2cb763c9daeb478228b79f",
+      "size_bytes": 47522,
+      "statement_count": 34
+    },
+    {
+      "slug": "abc-model",
+      "title": "ABC Model",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/192/165/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/192/165/index.html",
+      "sha256": "515541f84dab5ea71fa67e2b669c5742ac63dca13d3162009ee75e480b4e541c",
+      "size_bytes": 58251,
+      "statement_count": 27
+    },
+    {
+      "slug": "abc-opportunity",
+      "title": "ABC Opportunity",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/192/542/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/192/542/index.html",
+      "sha256": "492f41cb8f8a6ad51481d32b4b58338411f29a2a2fa4bafc6631d98939d0c6a1",
+      "size_bytes": 58251,
+      "statement_count": 27
+    },
+    {
+      "slug": "improving-how-we-improve",
+      "title": "\"Improving how we improve\"",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/192/546/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/192/546/index.html",
+      "sha256": "6d84947c3e29ec5ebd93b1839c00442bf1f1d01d9116d72c5ca585de2d15b57d",
+      "size_bytes": 58251,
+      "statement_count": 27
+    },
+    {
+      "slug": "a-call-to-action",
+      "title": "A Call to Action",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/194/537/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/194/537/index.html",
+      "sha256": "c512bf3bb3d6e0c9922a230e41c5fe5be10a22763a79cb31f145fe409baa92be",
+      "size_bytes": 56620,
+      "statement_count": 23
+    },
+    {
+      "slug": "slidedecks",
+      "title": "Slidedecks",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/200/174/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/200/174/index.html",
+      "sha256": "438e0e48a015ebbcf5d59320f7a339f74b3a3f8b3066be498d0ca612f4a65020",
+      "size_bytes": 43387,
+      "statement_count": 5
+    },
+    {
+      "slug": "books",
+      "title": "Books",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/201/183/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/201/183/index.html",
+      "sha256": "209053e666ac36007a562eddd87a96b6252bc00cd808d795a8e7444cbdf8bbee",
+      "size_bytes": 64502,
+      "statement_count": 60
+    },
+    {
+      "slug": "permissions",
+      "title": "Permissions",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/210/196/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/210/196/index.html",
+      "sha256": "239249282a47ae634785fd3b2dd57ff5c8270ed3fd9580f25460ef2025509349",
+      "size_bytes": 38934,
+      "statement_count": 8
+    },
+    {
+      "slug": "permissions-2",
+      "title": "Permissions",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/210/325/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/210/325/index.html",
+      "sha256": "092325a34b1512cacd945e4a614450e1104c0c3871b148e0b64cf3e949e6e372",
+      "size_bytes": 36887,
+      "statement_count": 8
+    },
+    {
+      "slug": "student-works",
+      "title": "Student Works",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/211/288/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/211/288/index.html",
+      "sha256": "7eea30606751cd1f418449ee844f852e58142f13719841de0b97de876fe1a84a",
+      "size_bytes": 65449,
+      "statement_count": 13
+    },
+    {
+      "slug": "top-2",
+      "title": "[Top]",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/content/view/216/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/216/index.html",
+      "sha256": "81f36979424e36c83f6664bb1f5c40f8bbf1423e24b082523663c5b08eb83949",
+      "size_bytes": 44354,
+      "statement_count": 5
+    },
+    {
+      "slug": "demos",
+      "title": "Demos",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/216/206/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/216/206/index.html",
+      "sha256": "f9932f90496e17a872102be9b88fc903e13c74ae818ac1361611e30b92e647bb",
+      "size_bytes": 47618,
+      "statement_count": 5
+    },
+    {
+      "slug": "a-history-in-pix",
+      "title": "A History in Pix",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/224/217/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/224/217/index.html",
+      "sha256": "cd2185d2335f9e016e5a47d88571cd32c7aa8ff68fed0290c4c9d0268ababdc6",
+      "size_bytes": 72105,
+      "statement_count": 48
+    },
+    {
+      "slug": "boosting-ciq",
+      "title": "Boosting CIQ",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/225/218/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/225/218/index.html",
+      "sha256": "fbdb456b35c4cd0616a49854afd6e71872e57f7683b0e37642fda43babbabb86",
+      "size_bytes": 38214,
+      "statement_count": 13
+    },
+    {
+      "slug": "getting-smarter-at-getting-smarter",
+      "title": "\"Getting smarter at getting smarter\"",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/225/550/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/225/550/index.html",
+      "sha256": "5a5c02395c818ffd42ab2003e2236b3bd770ee3ce8be4bc53d27ef864863d979",
+      "size_bytes": 38214,
+      "statement_count": 13
+    },
+    {
+      "slug": "in-essence",
+      "title": "In Essence",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/226/269/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/226/269/index.html",
+      "sha256": "5e78d5fdb2be103102d2d195a6bbb8c83841e87b8ac2ea36589b0a9af922a886",
+      "size_bytes": 37759,
+      "statement_count": 13
+    },
+    {
+      "slug": "bootstrapping",
+      "title": "Bootstrapping",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/226/503/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/226/503/index.html",
+      "sha256": "327b17999db8ba45ff4a25bebb8f76527d840418a9e75cafb5e6904b320504a4",
+      "size_bytes": 37759,
+      "statement_count": 13
+    },
+    {
+      "slug": "capability-frontier",
+      "title": "Capability Frontier",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/227/270/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/227/270/index.html",
+      "sha256": "d5112003a561dd788ae81ac29dc8d9ba3eb0a6f65124552714acdd794d8bf1ba",
+      "size_bytes": 42619,
+      "statement_count": 13
+    },
+    {
+      "slug": "frontier-outposts-accelerating-the-co-evolution",
+      "title": "Frontier Outposts - accelerating the co-evolution",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/227/551/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/227/551/index.html",
+      "sha256": "b2f7b0f4e798c903a11a0da4d778a0e746d8b6033d341bf915e920297c262b5e",
+      "size_bytes": 42400,
+      "statement_count": 13
+    },
+    {
+      "slug": "whole-capability",
+      "title": "Whole Capability",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/234/285/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/234/285/index.html",
+      "sha256": "be48c31f504d08bb2eb8b1794700e6846ed8e738b4b461f712d84ca59c3312c7",
+      "size_bytes": 47123,
+      "statement_count": 22
+    },
+    {
+      "slug": "connect",
+      "title": "Connect",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/235/241/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/235/241/index.html",
+      "sha256": "7586bf0e20426a758239b876b128ed3c10d876962ac0bc72ac3f0f56b0d9ee77",
+      "size_bytes": 34185,
+      "statement_count": 4
+    },
+    {
+      "slug": "our-website",
+      "title": "Our Website",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/240/246/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/240/246/index.html",
+      "sha256": "13944089c16223bd0538744c0a349a5e785ddcbca2af9d82dd3bdfe5d309049a",
+      "size_bytes": 42548,
+      "statement_count": 22
+    },
+    {
+      "slug": "audio-collection",
+      "title": "Audio Collection",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/242/251/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/242/251/index.html",
+      "sha256": "5d8bfe684d39e4c88588f522f41709c3a633dc7d155a3d9c74f1d83634e1d88c",
+      "size_bytes": 60614,
+      "statement_count": 14
+    },
+    {
+      "slug": "top-3",
+      "title": "[Top]",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/content/view/243/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/243/index.html",
+      "sha256": "3aaaf073adbb20b84fcb2955762dba9fdf4796cfcb1fa04f4fb5b00859f73b4a",
+      "size_bytes": 76537,
+      "statement_count": 59
+    },
+    {
+      "slug": "the-archive",
+      "title": "The Archive",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/243/253/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/243/253/index.html",
+      "sha256": "1cd142373e7716890047428bb5763bd3e525d25903ed8e48cc848ef9d08244c2",
+      "size_bytes": 78971,
+      "statement_count": 59
+    },
+    {
+      "slug": "virtual-tour",
+      "title": "Virtual Tour",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/243/516/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/243/516/index.html",
+      "sha256": "eb27df622c6948c9cb8393dc9c4fe103667afefc5b663ff71a9eb802e7cd3883",
+      "size_bytes": 78971,
+      "statement_count": 59
+    },
+    {
+      "slug": "key-events",
+      "title": "Key Events",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/244/255/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/244/255/index.html",
+      "sha256": "f211ae308f108fbb70ad2dcb2e21cbe2455d92daa0a5cb61502a4b2f90114a36",
+      "size_bytes": 56485,
+      "statement_count": 24
+    },
+    {
+      "slug": "a-brilliant-future-2",
+      "title": "A Brilliant Future",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/247/532/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/247/532/index.html",
+      "sha256": "8568e19753984b938dc26e2d07679f5c7b29ee01281ded276b961c678598b281",
+      "size_bytes": 33999,
+      "statement_count": 7
+    },
+    {
+      "slug": "a-paradigm-map",
+      "title": "A Paradigm Map",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/248/538/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/248/538/index.html",
+      "sha256": "dd20780fe65843b102adc5c31a7530dff923fb453073f767e6f2e05f3a2bb59b",
+      "size_bytes": 41293,
+      "statement_count": 6
+    },
+    {
+      "slug": "your-toolkit",
+      "title": "Your Toolkit",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/256/392/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/256/392/index.html",
+      "sha256": "d8e1bcee193846fa5d170d025bb7ffeae386da7b7ef1df9b2047235edc936750",
+      "size_bytes": 53130,
+      "statement_count": 8
+    },
+    {
+      "slug": "your-toolkit-2",
+      "title": "Your Toolkit",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/256/404/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/256/404/index.html",
+      "sha256": "ae8598f186d676b27caf69d080fde8022f6e192187e73614a5d841e5d788dec5",
+      "size_bytes": 53611,
+      "statement_count": 8
+    },
+    {
+      "slug": "bootstrapping-brilliance-in-your-teams-initiatives",
+      "title": "Bootstrapping Brilliance in your teams & initiatives",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/256/466/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/256/466/index.html",
+      "sha256": "abea745788700202607c8b5d4cacd5ae00adfdb60efe9c68038960bb8367de80",
+      "size_bytes": 53130,
+      "statement_count": 8
+    },
+    {
+      "slug": "bootstrapping-brilliance-in-your-teams-initiatives-2",
+      "title": "Bootstrapping Brilliance in your teams & initiatives",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/256/500/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/256/500/index.html",
+      "sha256": "e657200e43d0e3aa8df393ee519f8426e8f9668b57865f5e617b817cfa6173e9",
+      "size_bytes": 53611,
+      "statement_count": 8
+    },
+    {
+      "slug": "historic-firsts-2",
+      "title": "Historic Firsts",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/282/522/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/282/522/index.html",
+      "sha256": "169a486d52691267c1a9110adecb0b84ca92fbd8e2764e31f035882a958af031",
+      "size_bytes": 44512,
+      "statement_count": 4
+    },
+    {
+      "slug": "augment-tutor",
+      "title": "AUGMENT Tutor",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/299/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/299/index.html",
+      "sha256": "8b27265f378030a5fec01a79482b73a959b7d30a753f6f881cd1d375dcb7db11",
+      "size_bytes": 60053,
+      "statement_count": 77
+    },
+    {
+      "slug": "a-pivotal-strategy-2",
+      "title": "A Pivotal Strategy",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/311/531/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/311/531/index.html",
+      "sha256": "3aa7c401577aa765404133dd83aa87ba505484e65bcdb751ba283a49eacdb0c9",
+      "size_bytes": 81622,
+      "statement_count": 10
+    },
+    {
+      "slug": "our-people",
+      "title": "Our People",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/312/316/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/312/316/index.html",
+      "sha256": "ee9033c3b5c8d27d47a7b04361d3b02eeaa934ef0774368e286bac607a417553",
+      "size_bytes": 47551,
+      "statement_count": 5
+    },
+    {
+      "slug": "who-we-are",
+      "title": "Who We Are",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/312/318/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/312/318/index.html",
+      "sha256": "cf4d7874bc376e1481d4a466aca9923462b6dd49a5ae4b479c2056bd6cf42e1a",
+      "size_bytes": 47551,
+      "statement_count": 5
+    },
+    {
+      "slug": "augment-tutor2",
+      "title": "AUGMENT Tutor2",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/315/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/315/index.html",
+      "sha256": "dfecc0b76617c3d8d1e8e67ae11b801130751d6b8e1e732b264fdf7eb5444b4a",
+      "size_bytes": 66493,
+      "statement_count": 42
+    },
+    {
+      "slug": "engelbart-s-law",
+      "title": "Engelbart's Law",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/316/565/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/316/565/index.html",
+      "sha256": "aba58e95982688fd4158f102db98b503967f1818ececda805979b3129cd9ec9c",
+      "size_bytes": 38270,
+      "statement_count": 7
+    },
+    {
+      "slug": "join-us-2",
+      "title": "Join Us",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/326/339/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/326/339/index.html",
+      "sha256": "e30a0a2c47de59d7c86bbe146ffd85314b6f34685d4097d156fb769525ec4877",
+      "size_bytes": 35683,
+      "statement_count": 10
+    },
+    {
+      "slug": "welcome",
+      "title": "Welcome",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/331/557/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/331/557/index.html",
+      "sha256": "60c68dcd7de4d066be8e4cb492e5fd4f01e2cc319c56dc87ccb20bf39e367280",
+      "size_bytes": 99751,
+      "statement_count": 8
+    },
+    {
+      "slug": "universities",
+      "title": "Universities",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/341/372/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/341/372/index.html",
+      "sha256": "e880292d2d0191ce3f8cdee951bcc72563427a1460c0b601c7465887bc124ab9",
+      "size_bytes": 52372,
+      "statement_count": 10
+    },
+    {
+      "slug": "communities",
+      "title": "Communities",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/343/374/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/343/374/index.html",
+      "sha256": "4c3f8b56cd3c0cca498eb910d3858db2981c18448b3e2e49f363dbb5cf3cbaef",
+      "size_bytes": 68027,
+      "statement_count": 12
+    },
+    {
+      "slug": "augment-tutor3",
+      "title": "AUGMENT Tutor3",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/350/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/350/index.html",
+      "sha256": "6170d28c9fd4ccb0ccb08c3cb7e256e2d746fca6d9ab7a5ee88d17bf23a571e9",
+      "size_bytes": 143721,
+      "statement_count": 7
+    },
+    {
+      "slug": "on-exhibit",
+      "title": "On Exhibit",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/351/386/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/351/386/index.html",
+      "sha256": "3c942af41ac0739135251ada6e5103c4e4a98676f470212d293e41c1c815464c",
+      "size_bytes": 66246,
+      "statement_count": 11
+    },
+    {
+      "slug": "military-service",
+      "title": "Military Service",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/352/467/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/352/467/index.html",
+      "sha256": "bb42f93e5ba2057ab88244582fe35cb31077a31c47beffc6ecd20664dcda5b78",
+      "size_bytes": 35621,
+      "statement_count": 20
+    },
+    {
+      "slug": "press-inquiries",
+      "title": "Press Inquiries",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/353/390/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/353/390/index.html",
+      "sha256": "31cbf6d10566d40a2b2e64b4882fdc545d4f23c05b4485185fb9f030d9391804",
+      "size_bytes": 40594,
+      "statement_count": 15
+    },
+    {
+      "slug": "scholar-awards",
+      "title": "Scholar Awards",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/354/393/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/354/393/index.html",
+      "sha256": "74daf3c8c1964ece4ff90bce7ad4a0814ce2d0c6ed28186562557fa59ab1430b",
+      "size_bytes": 35527,
+      "statement_count": 6
+    },
+    {
+      "slug": "featured-tech",
+      "title": "Featured Tech",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/355/539/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/355/539/index.html",
+      "sha256": "4735c0940f6d716c8cd27700d2c01ea93a13aefcca3cf50a1fe6f8707ee70f8d",
+      "size_bytes": 42892,
+      "statement_count": 21
+    },
+    {
+      "slug": "hyperscope-2-0-2",
+      "title": "HyperScope 2.0",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/355/540/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/355/540/index.html",
+      "sha256": "cda43ace099b756fefb21c6b123cfff07acdf893f6f7411cf4d7b3ff578c2da5",
+      "size_bytes": 42892,
+      "statement_count": 21
+    },
+    {
+      "slug": "technology",
+      "title": "Technology",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/358/480/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/358/480/index.html",
+      "sha256": "766c22be3b57f1334a555aa46dd7dbcae7cb939a0f337e5042b75cbd2ea0b8ef",
+      "size_bytes": 61523,
+      "statement_count": 12
+    },
+    {
+      "slug": "press-archives",
+      "title": "Press Archives",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/367/416/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/367/416/index.html",
+      "sha256": "52dee65fb70af862c198779755b3828e1bd730bfb6bb4f05dbff883ea7766320",
+      "size_bytes": 29269,
+      "statement_count": 1
+    },
+    {
+      "slug": "new-dei",
+      "title": "New @DEI",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/368/420/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/368/420/index.html",
+      "sha256": "5ecc256955417c7eed9e0a9d020ec67634679ce4215966178420e8bb49b44fff",
+      "size_bytes": 32833,
+      "statement_count": 7
+    },
+    {
+      "slug": "engelbart-academy",
+      "title": "Engelbart Academy",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/370/499/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/370/499/index.html",
+      "sha256": "4ff5394b7911746242bd5d84988ca8fc441c70954675c0f65dcfa315e2afe7c0",
+      "size_bytes": 79851,
+      "statement_count": 9
+    },
+    {
+      "slug": "a-field-guide",
+      "title": "A Field Guide",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/380/524/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/380/524/index.html",
+      "sha256": "936a9af1821598e389a7ad6e4dcb6317880a6087b3b1774bfb303f80ed8f2781",
+      "size_bytes": 75567,
+      "statement_count": 61
+    },
+    {
+      "slug": "a-field-guide-to-augmenting-human-intellect",
+      "title": "A 'Field Guide' to Augmenting Human Intellect",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/380/553/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/380/553/index.html",
+      "sha256": "86e6828c5d10c3b7b1c80b9a3b5fa41991624d8e5016f763c240656ebbaee4a3",
+      "size_bytes": 75567,
+      "statement_count": 61
+    },
+    {
+      "slug": "augmenting-human-intellect",
+      "title": "Augmenting Human Intellect",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/380/566/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/380/566/index.html",
+      "sha256": "eab061b8e8e1211560469f6e321f4bbe6519b0b5f56aa5e575cb53c707b27a7a",
+      "size_bytes": 78283,
+      "statement_count": 61
+    },
+    {
+      "slug": "table-of-contents",
+      "title": "table of contents",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/content/view/385/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/385/index.html",
+      "sha256": "d171256821277c9bb64dd19a3cd4f459627eb2a56d335ede93f2f53b51cebc1c",
+      "size_bytes": 27842,
+      "statement_count": 0
+    },
+    {
+      "slug": "augment-tutor4",
+      "title": "AUGMENT Tutor4",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/387/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/387/index.html",
+      "sha256": "75b0fe5dedab58e3c7ba6a3bf5d1cdc4daee46ae03bf94b48c440027af4d3c54",
+      "size_bytes": 316919,
+      "statement_count": 16
+    },
+    {
+      "slug": "glossary",
+      "title": "Glossary",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/404/491/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/404/491/index.html",
+      "sha256": "de198905061ba4064c537abffb9a0c9423f78b166c1da7aec46f6ac920502c6a",
+      "size_bytes": 80401,
+      "statement_count": 18
+    },
+    {
+      "slug": "key-concepts",
+      "title": "Key Concepts",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/404/492/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/404/492/index.html",
+      "sha256": "b76e0febc4b5e1b151bf1e80cba9f92336b01bee691949138957d786c5cf3f2a",
+      "size_bytes": 80401,
+      "statement_count": 18
+    },
+    {
+      "slug": "our-initiatives",
+      "title": "Our Initiatives",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/84/123/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/84/123/index.html",
+      "sha256": "b6160aaea47dada67822fd350d55eb98fce36f318f4a85beaff54417e6c2040a",
+      "size_bytes": 74012,
+      "statement_count": 40
+    },
+    {
+      "slug": "our-initiatives-2",
+      "title": "Our Initiatives",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/84/487/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/84/487/index.html",
+      "sha256": "d3e1e12fab21d4317346bf22439da4cbb5bed06d08a29177e6634f6ca8a09e9b",
+      "size_bytes": 74520,
+      "statement_count": 40
+    },
+    {
+      "slug": "highlights",
+      "title": "Highlights",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/85/128/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/85/128/index.html",
+      "sha256": "a000763c413ece047d6bc7f9041a5142f58cc55aee5c9a9e4084db8393eec87f",
+      "size_bytes": 52377,
+      "statement_count": 53
+    },
+    {
+      "slug": "library",
+      "title": "Library",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/85/42/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/85/42/index.html",
+      "sha256": "fe7c19a76b21135933099313d6c8678ebb78845e93a654dd2e68621290c20705",
+      "size_bytes": 52304,
+      "statement_count": 53
+    },
+    {
+      "slug": "news-room",
+      "title": "News Room",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/86/133/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/86/133/index.html",
+      "sha256": "bd3763256d92d1680ffa15c35c49d3c993739291b95026ec0f2ba41bc61ea44f",
+      "size_bytes": 34639,
+      "statement_count": 9
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/86/43/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/86/43/index.html",
+      "sha256": "23176e61dc879e42b7ced4f173148bb79f2990073d32a7850510d2b29bc82ba7",
+      "size_bytes": 34626,
+      "statement_count": 9
+    },
+    {
+      "slug": "meet-doug",
+      "title": "Meet Doug",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/88/284/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/88/284/index.html",
+      "sha256": "6a56d96b7f38aa246161b7ccb32c59bf5cdebb76d89cf5c4ec0a147999f5612c",
+      "size_bytes": 35214,
+      "statement_count": 20
+    },
+    {
+      "slug": "bio",
+      "title": "Bio",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/88/45/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/88/45/index.html",
+      "sha256": "07b5c341142554ed150efe0cbb40ffa816f7d0a66536229d8ad23968a02ac8de",
+      "size_bytes": 36339,
+      "statement_count": 20
+    },
+    {
+      "slug": "meet-doug-2",
+      "title": "Meet Doug",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/88/518/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/88/518/index.html",
+      "sha256": "1a46e69e776a0281b518eba0580fda4c1d5c3a7e3a31eaa56804ce2d6a9fd49f",
+      "size_bytes": 36354,
+      "statement_count": 20
+    },
+    {
+      "slug": "and-more",
+      "title": "And More",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/88/552/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/88/552/index.html",
+      "sha256": "87743bd4ba0f259a89e6be978a8b314c509ebb35bd744eeceae03a6612790fe5",
+      "size_bytes": 36354,
+      "statement_count": 20
+    },
+    {
+      "slug": "awards",
+      "title": "Awards",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/89/47/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/89/47/index.html",
+      "sha256": "69e725eceb0d12b0be182082d7059a20cbf2e75bae6a5e6f656eceef65b928e0",
+      "size_bytes": 156055,
+      "statement_count": 68
+    },
+    {
+      "slug": "awards-gallery",
+      "title": "Awards Gallery",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/89/541/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/89/541/index.html",
+      "sha256": "6475adeff047a4e989e7fd784efa6bf5baaaae4f49d0cb4c46426ea32e681ef0",
+      "size_bytes": 155243,
+      "statement_count": 68
+    },
+    {
+      "slug": "patents",
+      "title": "Patents",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/content/view/90/48/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/90/48/index.html",
+      "sha256": "f3c56f6ff85aa4553ae7557282ce0a5606166bd9cf6ee827cb13ea2ea60c904d",
+      "size_bytes": 47006,
+      "statement_count": 27
+    },
+    {
+      "slug": "arc-timeline-highlights",
+      "title": "ARC Timeline Highlights",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/content/view/98/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/content/view/98/index.html",
+      "sha256": "06cb273bb1f544b4880fbdd3d1ab71d97403ba943760b9bfc02f1ebfd365eb2c",
+      "size_bytes": 69220,
+      "statement_count": 76
+    },
+    {
+      "slug": "introducing-the-augment-browser-beta-demo",
+      "title": "Introducing the Augment Browser - Beta Demo",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/demos/VATbrowser/index.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/demos/VATbrowser/index.html",
+      "sha256": "bc577c5852fbf97959d130221296ead065cc8aaf60959ee9f17d93320bd1848e",
+      "size_bytes": 5286,
+      "statement_count": 0
+    },
+    {
+      "slug": "table-of-contents-2",
+      "title": "table of contents",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/demos/augment-intro-vat-ui.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/demos/augment-intro-vat-ui.html",
+      "sha256": "f938f38bb939c25572eeafc919075d9c552c74afe8d8446cadcda7745ff4554e",
+      "size_bytes": 28528,
+      "statement_count": 0
+    },
+    {
+      "slug": "video-of-engelbart-s-conference-presentation",
+      "title": "Video of Engelbart's Conference Presentation",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/events/1968-demo-highlights.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/events/1968-demo-highlights.html",
+      "sha256": "5809da49bd1e0a0bb03f7113a2fdb62c7b80e0fe1dde7a372c01f4212cfecb79",
+      "size_bytes": 35280,
+      "statement_count": 0
+    },
+    {
+      "slug": "engelbart-s-unfinished-revolution",
+      "title": "Engelbart's Unfinished Revolution",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/events/30th.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/events/30th.html",
+      "sha256": "d7eb3a60197487b93f6d0d26265ec30c583601c1a68c2880fe76cb8c89785748",
+      "size_bytes": 47667,
+      "statement_count": 8
+    },
+    {
+      "slug": "1992-bootstrap-seminar",
+      "title": "1992 Bootstrap Seminar",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/events/bootstrap-seminar-199203.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/events/bootstrap-seminar-199203.html",
+      "sha256": "c563005021b681d9708bc4d07b6949755d85d5d955a846d68e09b6e3428ec3a9",
+      "size_bytes": 52732,
+      "statement_count": 5
+    },
+    {
+      "slug": "1995-management-seminar",
+      "title": "1995 Management Seminar",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/events/bootstrap-seminar-1995.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/events/bootstrap-seminar-1995.html",
+      "sha256": "af7b135625d2cef93485a2b532f55fd0a9f9a3f518822b69e2e3083c70b58634",
+      "size_bytes": 33773,
+      "statement_count": 3
+    },
+    {
+      "slug": "demo-of-nls-implementation",
+      "title": "Demo of NLS Implementation",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/firsts/1968-demo-interactive.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/firsts/1968-demo-interactive.html",
+      "sha256": "519e61a952f87bcce5b4415482d06357326cfab629ed2394931c05276981b1a8",
+      "size_bytes": 72106,
+      "statement_count": 9
+    },
+    {
+      "slug": "experience-the-1969-demo-interactively",
+      "title": "experience the 1969 demo interactively",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/firsts/1969-demo-interactive.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/firsts/1969-demo-interactive.html",
+      "sha256": "c3ba149af569aa88e69d2ef6c9dd1843b7c67dbde418febc6f3790320d1faddb",
+      "size_bytes": 65687,
+      "statement_count": 7
+    },
+    {
+      "slug": "1968-demo",
+      "title": "1968-demo",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/firsts/dougs-1968-demo.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/firsts/dougs-1968-demo.html",
+      "sha256": "145955b0a3b6815b2bcdd4fe5417962be35bcac90772df4baac647a120ffb9a8",
+      "size_bytes": 83544,
+      "statement_count": 42
+    },
+    {
+      "slug": "doug-s-1969-demo-sequel",
+      "title": "Doug's 1969 Demo Sequel",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/firsts/dougs-1969-demo.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/firsts/dougs-1969-demo.html",
+      "sha256": "d7d814db40d25ee70641f64a48cbd94a36c028268c58eb93efdf2d650804ff3f",
+      "size_bytes": 56042,
+      "statement_count": 17
+    },
+    {
+      "slug": "5-key-keyset",
+      "title": "5-key keyset",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/firsts/keyset.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/firsts/keyset.html",
+      "sha256": "51c5c13420504d3f75115199117d999702cbc9704fd04ed363da241b6f84ce8b",
+      "size_bytes": 48197,
+      "statement_count": 26
+    },
+    {
+      "slug": "original-computer-mouse",
+      "title": "original computer mouse",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/firsts/mouse.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/firsts/mouse.html",
+      "sha256": "36018637aeb99b6117595966f7c4fdb276259683349234dd966a66b37bae48ae",
+      "size_bytes": 78848,
+      "statement_count": 62
+    },
+    {
+      "slug": "pioneering-firsts",
+      "title": "Pioneering Firsts",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/history/engelbart-lifetime-pursuit.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/history/engelbart-lifetime-pursuit.html",
+      "sha256": "78b688ab6e0cd6ce592a2103de63f4ca554d512f7032d24d84808a398323815e",
+      "size_bytes": 76245,
+      "statement_count": 70
+    },
+    {
+      "slug": "a-lifetime-pursuit-2",
+      "title": "A Lifetime Pursuit",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/history/engelbart.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/history/engelbart.html",
+      "sha256": "6ef7e9acc18cd4893b94ac48fda5dd41f0402d2d1f71b63b42fa34c41559f79d",
+      "size_bytes": 76245,
+      "statement_count": 70
+    },
+    {
+      "slug": "historic-events-2",
+      "title": "Historic Events",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/history/events.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/history/events.html",
+      "sha256": "aaa3908a860902c49a90419767302a8f3b1870af252a2e89fd07ad61441ae889",
+      "size_bytes": 54945,
+      "statement_count": 24
+    },
+    {
+      "slug": "on-exhibit-2",
+      "title": "On Exhibit",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/history/exhibits.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/history/exhibits.html",
+      "sha256": "6d737b2d4bd56725270d734c0a2bc88d8a29f491c604a7d9169e6025d45be66b",
+      "size_bytes": 64746,
+      "statement_count": 11
+    },
+    {
+      "slug": "visit-our-history-in-pix",
+      "title": "Visit our History in Pix",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/history/pix.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/history/pix.html",
+      "sha256": "b51d1ee8acb7a132ec093fa36bc5d17a57ff9be15c6f412f913fd42659c81a6f",
+      "size_bytes": 69727,
+      "statement_count": 48
+    },
+    {
+      "slug": "about-hyperscope-2-0",
+      "title": "About HyperScope 2.0",
+      "section": "Demos",
+      "url": "https://www.dougengelbart.org/hs2",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/hs2.html",
+      "sha256": "7ebc8156064412173c0b8577b55a55978f496b3fad50fa5db48b1fd9b0c77c57",
+      "size_bytes": 41182,
+      "statement_count": 21
+    },
+    {
+      "slug": "bibliography-summary",
+      "title": "bibliography-summary",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/library/bibliography-summary.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/bibliography-summary.html",
+      "sha256": "b7c73d2e79b617a9d73265df3ea5096b14e2b40f423751a104b4dd1ec3b243f2",
+      "size_bytes": 65230,
+      "statement_count": 79
+    },
+    {
+      "slug": "nls-user-docs",
+      "title": "nls-user-docs",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/library/content/view/107",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/content/view/107.html",
+      "sha256": "323599d44ca34cd43bfc0832712b685ec5babe10be142839d3cc7725c32cec0f",
+      "size_bytes": 90797,
+      "statement_count": 91
+    },
+    {
+      "slug": "demos-catalog",
+      "title": "demos-catalog",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/library/demos.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/demos.html",
+      "sha256": "fa6d5c8a08d2287e451af6fcd4dc1326bf5b8e13146e2cc1a33fa14c1d33472e",
+      "size_bytes": 44354,
+      "statement_count": 5
+    },
+    {
+      "slug": "engelbart-archives",
+      "title": "engelbart-archives",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/library/engelbart-archives.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/engelbart-archives.html",
+      "sha256": "9750b4a081c553024086bcff452e9260f7b21d33253dff4402816bee58d5825f",
+      "size_bytes": 76537,
+      "statement_count": 59
+    },
+    {
+      "slug": "slides",
+      "title": "slides",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/library/slides.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/slides.html",
+      "sha256": "5f08b50af80ad7275cc5edbfe5db752c4d94d54f121d056ef09581e6a8db3a81",
+      "size_bytes": 40131,
+      "statement_count": 5
+    },
+    {
+      "slug": "stanford-collections",
+      "title": "Stanford Collections",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/library/stanford.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/stanford.html",
+      "sha256": "92d72725fbb1407f629178496d2622331e38a0881116083fac8ee73f4c1b3b57",
+      "size_bytes": 32664,
+      "statement_count": 6
+    },
+    {
+      "slug": "engelbart-videography",
+      "title": "Engelbart Videography",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/library/videography.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/library/videography.html",
+      "sha256": "eb2f5740617c0da65c5e2477077f9994bc31d460e290fbe794ab3d483f875a2c",
+      "size_bytes": 51999,
+      "statement_count": 27
+    },
+    {
+      "slug": "mousesite",
+      "title": "MouseSite",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/mousesite/",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/mousesite/index.html",
+      "sha256": "1797e45f08c673dd2048aa65351b1953e6d7c2aaa1ceb84557cf6fa5020f54fe",
+      "size_bytes": 12709,
+      "statement_count": 1
+    },
+    {
+      "slug": "demo",
+      "title": "Demo",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/mousesite/1968Demo.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/mousesite/1968Demo.html",
+      "sha256": "b702996e6cf792d7b302e8a12405f59e3d650960dba38bc0b778ff4600c157ef",
+      "size_bytes": 45254,
+      "statement_count": 1
+    },
+    {
+      "slug": "archive",
+      "title": "Archive",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/mousesite/Archive.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/mousesite/Archive.html",
+      "sha256": "1e81fdf6b808d094c5de75efb83980aec6db27829fe770b47c5473b9f6f7cee6",
+      "size_bytes": 15778,
+      "statement_count": 1
+    },
+    {
+      "slug": "annotated-table-of-contents",
+      "title": "Annotated Table of Contents",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/mousesite/EngelbartPapers/Contents.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/mousesite/EngelbartPapers/Contents.html",
+      "sha256": "858d8e7891fc87330757ef2c25ed9f8dfae8f04c05d8b214698d167af52d00aa",
+      "size_bytes": 50151,
+      "statement_count": 0
+    },
+    {
+      "slug": "original-finding-aid",
+      "title": "Original Finding Aid",
+      "section": "Archives",
+      "url": "https://www.dougengelbart.org/mousesite/EngelbartPapers/FindingAid.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/mousesite/EngelbartPapers/FindingAid.html",
+      "sha256": "3454d5eb363475d49c326374c117b2d897a04e095061f2433b9982d55e241078",
+      "size_bytes": 43763,
+      "statement_count": 1
+    },
+    {
+      "slug": "augmenting-human-intellect-a-conceptual-framework",
+      "title": "Augmenting Human Intellect: A Conceptual Framework",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/pubs/Augmenting-Human-Intellect.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/Augmenting-Human-Intellect.html",
+      "sha256": "4dff0c989fcf3e634b9b984fa7f1a959928e4fb3e53e41c1b7cb9ec73b244035",
+      "size_bytes": 514409,
+      "statement_count": 510
+    },
+    {
+      "slug": "augmenting-human-intellect-a-conceptual-framework-2",
+      "title": "Augmenting Human Intellect: A Conceptual Framework",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/pubs/AugmentingHumanIntellect.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/AugmentingHumanIntellect.html",
+      "sha256": "4dff0c989fcf3e634b9b984fa7f1a959928e4fb3e53e41c1b7cb9ec73b244035",
+      "size_bytes": 514409,
+      "statement_count": 510
+    },
+    {
+      "slug": "augment-133150",
+      "title": "AUGMENT,133150,",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/pubs/augment-133150.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/augment-133150.html",
+      "sha256": "e650d96fec645ed65b7a1fb505af7b7821bfa6d103d7d6699931af33a833a6ba",
+      "size_bytes": 98855,
+      "statement_count": 25
+    },
+    {
+      "slug": "augment-133183",
+      "title": "AUGMENT,133183,",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/pubs/augment-133183.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/augment-133183.html",
+      "sha256": "8ff0528a339ab9129b1718031b678e7395df9aac882ad2646f94917a77a889a3",
+      "size_bytes": 176185,
+      "statement_count": 163
+    },
+    {
+      "slug": "improving-our-ability-to-improve-a-call-for-investment-in-a-new-future",
+      "title": "Improving our ability to improve: A call for investment in a new future",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/pubs/augment-133321.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/augment-133321.html",
+      "sha256": "be791b614d092912744a92f4757071f947ce51e3f093c365a5011f5299ced892",
+      "size_bytes": 99300,
+      "statement_count": 109
+    },
+    {
+      "slug": "print-version",
+      "title": "print-version",
+      "section": "Bibliography",
+      "url": "https://www.dougengelbart.org/pubs/papers/scanned-original/2003-augment-133321-Improving-Our-Ability-to-Improve-ibm-symposium.pdf",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/papers/scanned-original/2003-augment-133321-Improving-Our-Ability-to-Improve-ibm-symposium.pdf",
+      "sha256": "f85755da2df5eddf4bbeb8ecb0d0ce0212e79eb948f6d42d246070b579cb71ca",
+      "size_bytes": 3306105,
+      "statement_count": 0
+    },
+    {
+      "slug": "pdf",
+      "title": "PDF",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/pubs/userguides/applications-features.pdf",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/userguides/applications-features.pdf",
+      "sha256": "35cc3195bb0a920bd12dfeccec10fdfd45150e074d4155d8c1ebff1dc7bc0dc6",
+      "size_bytes": 732721,
+      "statement_count": 0
+    },
+    {
+      "slug": "pdf-2",
+      "title": "PDF",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/pubs/userguides/tutor2.pdf",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/userguides/tutor2.pdf",
+      "sha256": "ab242cb6cd8ec9582cf473dca8cdcb696d00ae529bd612ad7140e588ea6ebf69",
+      "size_bytes": 3387430,
+      "statement_count": 0
+    },
+    {
+      "slug": "pdf-3",
+      "title": "PDF",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/pubs/userguides/tutor3.pdf",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/userguides/tutor3.pdf",
+      "sha256": "0833b35b33e4db599af7d5da38f3ca0e1133797f2d72b1cae6817ef1edc0be6c",
+      "size_bytes": 4481099,
+      "statement_count": 0
+    },
+    {
+      "slug": "pdf-4",
+      "title": "PDF",
+      "section": "NLS & AUGMENT Docs",
+      "url": "https://www.dougengelbart.org/pubs/userguides/tutor4.pdf",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/pubs/userguides/tutor4.pdf",
+      "sha256": "171610e957079975b0d508e690f53bec99da331a0c778e992c9f50940b83ac3b",
+      "size_bytes": 18990210,
+      "statement_count": 0
+    },
+    {
+      "slug": "sitemap",
+      "title": "sitemap",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/site/index.php?option=com_joomap&Itemid=28",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/site/index_option-com-joomap-itemid-28.php",
+      "sha256": "c95f47eb1a15295ac477accc22f6fb7a6a9b85d2651a8c3dcf3ad5de76b1dfa7",
+      "size_bytes": 34441,
+      "statement_count": 0
+    },
+    {
+      "slug": "engelbart-academy-2",
+      "title": "Engelbart Academy",
+      "section": "Site Map",
+      "url": "https://www.dougengelbart.org/vision/engelbart-academy.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/vision/engelbart-academy.html",
+      "sha256": "c0d8154526a3da5ae54176fc93ee9f056d97469b5e47e60ec2170e8f54f304b1",
+      "size_bytes": 96223,
+      "statement_count": 11
+    },
+    {
+      "slug": "paradigm-map",
+      "title": "paradigm-map",
+      "section": "Seed Portal",
+      "url": "https://www.dougengelbart.org/vision/paradigm-map.html",
+      "mirror_rel": "resources/mirror/www.dougengelbart.org/vision/paradigm-map.html",
+      "sha256": "6e84de450abda38c773329f08a717ec8eb00a67c3a5a6d35eab6615d100b26ce",
+      "size_bytes": 39562,
+      "statement_count": 6
+    }
+  ]
+}

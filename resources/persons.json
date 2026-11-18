@@ -1,0 +1,60 @@
+{
+  "persons": [
+    {
+      "id": "engelbart",
+      "name": "Douglas C. Engelbart",
+      "dates": "1925–2013",
+      "role": "Founder, SRI Augmentation Research Center (ARC) & Doug Engelbart Institute",
+      "work": "Augmenting Human Intellect (1962), NLS/AUGMENT, The Mother of All Demos (1968)"
+    },
+    {
+      "id": "bush",
+      "name": "Vannevar Bush",
+      "dates": "1890–1974",
+      "role": "Director, OSRD; Author of 'As We May Think' (1945)",
+      "work": "Memex associative trail concept cited in (AUGMENT,3906,) §III.B"
+    },
+    {
+      "id": "licklider",
+      "name": "J. C. R. Licklider",
+      "dates": "1915–1990",
+      "role": "First Director of ARPA IPTO; Author of 'Man-Computer Symbiosis' (1960)",
+      "work": "Early sponsor of Engelbart's SRI Augmentation Research Center"
+    },
+    {
+      "id": "english",
+      "name": "William K. (Bill) English",
+      "dates": "1929–2020",
+      "role": "Chief Engineer, SRI ARC; Co-inventor of the Mouse & Director of the 1968 Demo",
+      "work": "Display-Selection Techniques for Text Manipulation (1967) & 1968 FJCC staging"
+    },
+    {
+      "id": "rulifson",
+      "name": "Jeff Rulifson",
+      "dates": "1941–",
+      "role": "Lead Software Architect of NLS at SRI ARC",
+      "work": "MOL940, Tree Meta compiler-compiler, and NLS statement/viewspec kernel"
+    },
+    {
+      "id": "paxton",
+      "name": "Bill Paxton",
+      "dates": "1943–",
+      "role": "SRI ARC Researcher & Menlo Park Shared-Screen Collaborator in the 1968 Demo",
+      "work": "NLS collaborative editing & text formatting"
+    },
+    {
+      "id": "feinler",
+      "name": "Elizabeth J. (Jake) Feinler",
+      "dates": "1931–",
+      "role": "Director, ARPANET Network Information Center (NIC) at SRI",
+      "work": "ARPANET Resource Handbook, NIC directory services, and top-level domain naming"
+    },
+    {
+      "id": "nelson",
+      "name": "Theodor Holm Nelson",
+      "dates": "1937–",
+      "role": "Creator of Project Xanadu; Coiner of 'Hypertext' & 'Transclusion'",
+      "work": "File Structure for the Complex (1965), Computer Lib (1974), Literary Machines (1981)"
+    }
+  ]
+}

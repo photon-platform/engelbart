@@ -1,0 +1,61 @@
+{
+  "citations": [
+    {
+      "id": "bush-1945",
+      "author": "Vannevar Bush",
+      "year": "1945",
+      "title": "As We May Think",
+      "venue": "The Atlantic Monthly, 176(1), 101–108"
+    },
+    {
+      "id": "augment-133181",
+      "author": "Douglas C. Engelbart",
+      "year": "1961",
+      "title": "Special Considerations of the Individual as a User, Generator, and Retriever of Information",
+      "venue": "American Documentation, 12(2), 121–125 (AUGMENT,133181,)"
+    },
+    {
+      "id": "augment-3906",
+      "author": "Douglas C. Engelbart",
+      "year": "1962",
+      "title": "Augmenting Human Intellect: A Conceptual Framework",
+      "venue": "SRI Summary Report AFOSR-3223 (AUGMENT,3906,)",
+      "repository": "photon-platform/engelbart"
+    },
+    {
+      "id": "augment-3954",
+      "author": "Douglas C. Engelbart & William K. English",
+      "year": "1968",
+      "title": "A Research Center for Augmenting Human Intellect",
+      "venue": "AFIPS Fall Joint Computer Conference Proceedings, Vol. 33, 395–410 (AUGMENT,3954,)"
+    },
+    {
+      "id": "augment-33076",
+      "author": "Douglas C. Engelbart",
+      "year": "1975",
+      "title": "NLS Teleconferencing Features: The Journal and Shared-Screen Telephoning",
+      "venue": "COMPCON 75 Digest, 173–176 (AUGMENT,33076,)"
+    },
+    {
+      "id": "augment-132082",
+      "author": "Douglas C. Engelbart",
+      "year": "1990",
+      "title": "Knowledge-Domain Interoperability and an Open Hyperdocument System",
+      "venue": "Proceedings of ACM CSCW '90, 143–156 (AUGMENT,132082,)"
+    },
+    {
+      "id": "augment-132811",
+      "author": "Douglas C. Engelbart",
+      "year": "1992",
+      "title": "Toward High-Performance Organizations: A Strategic Role for Groupware",
+      "venue": "GroupWare '92 Proceedings (AUGMENT,132811,)"
+    },
+    {
+      "id": "augment-133188",
+      "author": "Douglas C. Engelbart",
+      "year": "1995",
+      "title": "Toward Augmenting the Human Intellect and Boosting our Collective IQ",
+      "venue": "Communications of the ACM, 38(8), 30–33 (AUGMENT,133188,)"
+    }
+  ]
+}
