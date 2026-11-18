@@ -373,6 +373,12 @@ def build_ahi_codex_rst(
         "   builders, and visitors can navigate directly—realized today as a zero-install browser "
         "   archive and printable Abbey visitor guide.",
         "",
+        ".. seealso::",
+        "",
+        "   Read the full illustrated case study and 14-capability audit in "
+        ":ref:`The Augmented Architect: 1962 Prophecy Meets Mount Angel "
+        "<augmented-architect-story>`.",
+        "",
     ]
     comm_path = codex_dir / "01-introduction" / "commentary.rst"
     comm_path.write_text("\n".join(comm_lines), encoding="utf-8")

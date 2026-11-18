@@ -1,5 +1,5 @@
 :navigation: header
-:order: 2
+:order: 3
 :nav_title: Mother of All Demos
 :breadcrumb_title: Mother of All Demos
 

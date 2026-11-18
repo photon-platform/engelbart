@@ -1,5 +1,5 @@
 :navigation: header
-:order: 3
+:order: 4
 :nav_title: Systems Atlas
 :breadcrumb_title: Systems Atlas
 

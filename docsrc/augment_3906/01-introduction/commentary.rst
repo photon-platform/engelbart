@@ -27,3 +27,7 @@ Line-by-Line Concordance with Modern Voice-Driven Modeling
    Statement :ref:`[1a16] <ahi-1a16>` predicts slicing the interior, inspecting custom    fixtures in situ, and computing exact seasonal solar angles. The Mount Angel WebGL2    model provides live architectural section cuts, custom Artek seating and parapet    mushroom lamps built from photographs, and continuous day/hour sun-path simulation.
 5. **The Living Design Manual (`[1a18]`)**:
    Statement :ref:`[1a18] <ahi-1a18>` envisions storing both the 3D geometry and its    interlinked *"thought structure"* as an interactive design manual that clients,    builders, and visitors can navigate directly—realized today as a zero-install browser    archive and printable Abbey visitor guide.
+
+.. seealso::
+
+   Read the full illustrated case study and 14-capability audit in :ref:`The Augmented Architect: 1962 Prophecy Meets Mount Angel <augmented-architect-story>`.

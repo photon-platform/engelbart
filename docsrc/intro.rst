@@ -21,6 +21,10 @@ Explore the Archive
 - :ref:`Augmenting Human Intellect (1962 Codex) <augment_3906-index>` — Complete
   hierarchical statement edition preserving canonical **Purple Numbers** alongside
   2026 architectural commentary.
+- :ref:`The Augmented Architect: 1962 Prophecy Meets Mount Angel <augmented-architect-story>` —
+  Illustrated scene-by-scene comparison and **14-Capability Scorecard** measuring
+  Engelbart's 1962 predictions against the 2026 voice-directed reconstruction of
+  Alvar Aalto's Mount Angel Abbey Library.
 - :ref:`The Mother of All Demos (1968) <mother-of-all-demos>` — Act-by-act
   presentation study of the December 9, 1968 FJCC landmark—celebrating how Doug
   grounded revolutionary computing in a humble grocery & errand list—with an

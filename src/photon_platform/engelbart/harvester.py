@@ -553,7 +553,7 @@ def build_archive_rst(
 
     lines: list[str] = [
         ":navigation: header",
-        ":order: 4",
+        ":order: 5",
         ":nav_title: Archive Catalog",
         ":breadcrumb_title: Archive Catalog",
         "",

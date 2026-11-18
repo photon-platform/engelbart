@@ -1,5 +1,5 @@
 :navigation: header
-:order: 5
+:order: 6
 :nav_title: People
 
 .. _persons:

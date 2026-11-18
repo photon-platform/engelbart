@@ -1,5 +1,5 @@
 :navigation: header
-:order: 4
+:order: 5
 :nav_title: Archive Catalog
 :breadcrumb_title: Archive Catalog
 
