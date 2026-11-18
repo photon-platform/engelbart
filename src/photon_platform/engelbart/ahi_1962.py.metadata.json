@@ -1,4 +1,4 @@
 {
-  "summary": "Parser and RST codex builder for Engelbart's 1962 Augmenting Human Intellect (AUGMENT,3906,).",
-  "updatedAt": "2026-11-18T15:43:11.096693702Z"
+  "summary": "Updated ahi_1962.py emitting :type: chapter, :title:, :excerpt:, and all 8 canonical sections (Frontmatter, I-VI, Endnotes & References).",
+  "updatedAt": "2026-11-18T17:44:24.566324301Z"
 }

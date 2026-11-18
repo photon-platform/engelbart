@@ -64,9 +64,10 @@ def test_purple_number_parser_and_codex_builder(tmp_path: Path) -> None:
 
     written = build_ahi_codex_rst(nodes, tmp_path)
     assert (tmp_path / "resources" / "augment_3906" / "statements.json").is_file()
+    assert (tmp_path / "docsrc" / "augment_3906" / "00-frontmatter" / "index.rst").is_file()
     assert (tmp_path / "docsrc" / "augment_3906" / "01-introduction" / "index.rst").is_file()
     assert (tmp_path / "docsrc" / "augment_3906" / "01-introduction" / "commentary.rst").is_file()
-    assert len(written) == 7
+    assert len(written) == 10
 
 
 def test_catalog_stats_consistency() -> None:

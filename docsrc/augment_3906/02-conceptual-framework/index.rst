@@ -1,7 +1,10 @@
 :layout: book
-:order: 2
+:type: chapter
+:order: 3
+:title: II. Conceptual Framework (H-LAM/T)
 :nav_title: II. Conceptual Framework (H-LAM/T)
 :breadcrumb_title: II. Conceptual Framework (H-LAM/T)
+:excerpt: Augmentation means, process & repertoire hierarchies, executive capability, synergism, and detailed H-LAM/T system architecture.
 
 .. _ahi-02-conceptual-framework:
 
@@ -9,7 +12,7 @@
 II. Conceptual Framework (H-LAM/T)
 ==================================
 
-.. rubric:: Augmentation means, process & repertoire hierarchies, executive capability, synergism, and the H-LAM/T system.
+.. rubric:: Augmentation means, process & repertoire hierarchies, executive capability, synergism, and detailed H-LAM/T system architecture.
 
 | **NLS Journal Locator:** ``(AUGMENT,3906,2)``
 | **Statements in Section:** 126 hierarchical Purple Number nodes

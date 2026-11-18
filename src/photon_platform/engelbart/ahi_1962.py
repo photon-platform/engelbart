@@ -17,42 +17,64 @@ __all__ = [
     "parse_augment_html_statements",
 ]
 
-_SID_PATTERN = re.compile(r"^[1-9][0-9]*(?:[a-z]+[0-9]*)*$")
+_SID_PATTERN = re.compile(r"^[0-9]+(?:[a-z]+[0-9]*)*$")
 
-AHI_SECTIONS: tuple[tuple[str, str, str, str], ...] = (
+AHI_SECTIONS: tuple[tuple[str, tuple[str, ...], str, str], ...] = (
+    (
+        "00-frontmatter",
+        ("0", "9", "10"),
+        "Abstract & Foreword",
+        "Original October 1962 SRI Summary Report abstract (9) and foreword (10) "
+        "for Contract AF 49(638)-1024.",
+    ),
     (
         "01-introduction",
-        "1",
+        ("1",),
         "I. Introduction & The Augmented Architect",
         "General orientation (1a), the 1962 'Augmented Architect' & his 'clerk' (1a10–1a19), "
         "and study objectives (1b).",
     ),
     (
         "02-conceptual-framework",
-        "2",
+        ("2",),
         "II. Conceptual Framework (H-LAM/T)",
         "Augmentation means, process & repertoire hierarchies, executive capability, "
-        "synergism, and the H-LAM/T system.",
+        "synergism, and detailed H-LAM/T system architecture.",
     ),
     (
         "03-examples-and-discussion",
-        "3",
+        ("3",),
         "III. Examples and Discussion",
-        "Vannevar Bush's Memex, coordinate slip-card indexing, symbol-structuring "
-        "evolution, and the 'Joe' dialogue walkthrough.",
+        "Vannevar Bush's Memex, optical-coincidence slip-card indexing, symbol-structuring "
+        "evolution, and the fictional 'Joe' dialogue walkthrough.",
     ),
     (
         "04-research-recommendations",
-        "4",
+        ("4",),
         "IV. Research Recommendations",
-        "Bootstrapping strategy: equipping the augmentation research team itself "
-        "with real-time CRT workstations first.",
+        "Bootstrapping strategy: equipping the augmentation research laboratory itself "
+        "with real-time CRT workstations and programmer tools first.",
     ),
     (
-        "05-summary-and-conclusions",
-        "5",
-        "V–VI. Summary & Conclusions",
-        "Synthesis of the H-LAM/T hypothesis, capability redesign, and long-horizon outlook.",
+        "05-summary",
+        ("5",),
+        "V. Summary",
+        "Condensed synthesis of the H-LAM/T hypothesis, capability hierarchy redesign, "
+        "and guided evolutionary research program.",
+    ),
+    (
+        "06-conclusions",
+        ("6",),
+        "VI. Conclusions",
+        "Core strategic conclusions on composite human-machine intellectual effectiveness "
+        "and prototype workstation priorities.",
+    ),
+    (
+        "07-endnotes-and-references",
+        ("7", "8", "11"),
+        "Endnotes, References & Illustrations",
+        "Authorial notes (7), cited 1945–1962 literature including Bush and Licklider (8), "
+        "and list of figures (11).",
     ),
 )
 
@@ -61,6 +83,12 @@ def _sid_depth(sid: str) -> int:
     """Compute structural tree depth of an NLS statement identifier (e.g. ``1a11`` -> ``3``)."""
     groups = re.findall(r"[0-9]+|[a-z]+", sid)
     return max(1, len(groups))
+
+
+def _sid_root_number(sid: str) -> str:
+    """Return leading integer section token of a statement identifier (e.g. ``10a1`` -> ``10``)."""
+    match = re.match(r"^([0-9]+)", sid)
+    return match.group(1) if match else ""
 
 
 class _AugmentStatementParser(HTMLParser):
@@ -114,7 +142,7 @@ class _AugmentStatementParser(HTMLParser):
         if low in ("h1", "h2", "h3", "h4") and self._in_heading:
             self._in_heading = False
             raw_h = re.sub(r"\s+", " ", "".join(self._heading_buf)).strip()
-            raw_h = re.sub(r"\s+[1-9][0-9]*(?:[a-z]+[0-9]*)*$", "", raw_h).strip()
+            raw_h = re.sub(r"\s+[0-9]+(?:[a-z]+[0-9]*)*$", "", raw_h).strip()
             if raw_h:
                 self._current_heading = raw_h
         elif low in ("p", "li", "dd", "blockquote") and self._in_block:
@@ -136,7 +164,6 @@ class _AugmentStatementParser(HTMLParser):
         if not sid or sid in self._seen_sids:
             return
         text = html.unescape(re.sub(r"\s+", " ", "".join(self._block_buf)).strip())
-        # Strip trailing Purple Number token repeated at end of paragraph
         suffix_pat = re.compile(rf"(?:\s*\[?{re.escape(sid)}\]?)+$")
         text = suffix_pat.sub("", text).strip()
         if len(text) < 12:
@@ -234,28 +261,21 @@ def build_ahi_codex_rst(
     codex_dir = repo_root / "docsrc" / "augment_3906"
     codex_dir.mkdir(parents=True, exist_ok=True)
 
-    for order_idx, (slug, prefix, title, summary) in enumerate(AHI_SECTIONS, start=1):
+    for order_idx, (slug, prefixes, title, summary) in enumerate(AHI_SECTIONS, start=1):
         unit_dir = codex_dir / slug
         unit_dir.mkdir(parents=True, exist_ok=True)
 
-        if prefix == "5":
-            sec_nodes = [
-                n
-                for n in statements
-                if re.match(r"^[56](?:[^0-9]|$)", n.sid)
-            ]
-        else:
-            sec_nodes = [
-                n
-                for n in statements
-                if re.match(rf"^{re.escape(prefix)}(?:[^0-9]|$)", n.sid)
-            ]
+        sec_nodes = [n for n in statements if _sid_root_number(n.sid) in prefixes]
+        loc_label = ",".join(prefixes)
 
         lines: list[str] = [
             ":layout: book",
+            ":type: chapter",
             f":order: {order_idx}",
+            f":title: {title}",
             f":nav_title: {title}",
             f":breadcrumb_title: {title}",
+            f":excerpt: {summary}",
         ]
         if slug == "01-introduction":
             lines.append(":tracks: English=index.rst, Notes=commentary.rst")
@@ -270,7 +290,7 @@ def build_ahi_codex_rst(
                 "",
                 f".. rubric:: {summary}",
                 "",
-                f"| **NLS Journal Locator:** ``(AUGMENT,3906,{prefix})``",
+                f"| **NLS Journal Locator:** ``(AUGMENT,3906,{loc_label})``",
                 f"| **Statements in Section:** {len(sec_nodes)} hierarchical Purple Number nodes",
                 "",
             ]
@@ -302,10 +322,10 @@ def build_ahi_codex_rst(
         chapter_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
         written.append(chapter_path)
 
-    # Companion commentary track for Section I: 1962 Augmented Architect <-> 2026 Mount Angel
     comm_title = "Commentary: From the 1962 'Augmented Architect' to Mount Angel (2026)"
     comm_lines = [
         ":layout: book",
+        f":title: {comm_title}",
         f":nav_title: {comm_title}",
         ":breadcrumb_title: Notes",
         ":tracks: English=index.rst, Notes=commentary.rst",

@@ -1,7 +1,10 @@
 :layout: book
-:order: 3
+:type: chapter
+:order: 4
+:title: III. Examples and Discussion
 :nav_title: III. Examples and Discussion
 :breadcrumb_title: III. Examples and Discussion
+:excerpt: Vannevar Bush's Memex, optical-coincidence slip-card indexing, symbol-structuring evolution, and the fictional 'Joe' dialogue walkthrough.
 
 .. _ahi-03-examples-and-discussion:
 
@@ -9,7 +12,7 @@
 III. Examples and Discussion
 ============================
 
-.. rubric:: Vannevar Bush's Memex, coordinate slip-card indexing, symbol-structuring evolution, and the 'Joe' dialogue walkthrough.
+.. rubric:: Vannevar Bush's Memex, optical-coincidence slip-card indexing, symbol-structuring evolution, and the fictional 'Joe' dialogue walkthrough.
 
 | **NLS Journal Locator:** ``(AUGMENT,3906,3)``
 | **Statements in Section:** 196 hierarchical Purple Number nodes

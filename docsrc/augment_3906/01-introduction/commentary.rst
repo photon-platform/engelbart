@@ -1,4 +1,5 @@
 :layout: book
+:title: Commentary: From the 1962 'Augmented Architect' to Mount Angel (2026)
 :nav_title: Commentary: From the 1962 'Augmented Architect' to Mount Angel (2026)
 :breadcrumb_title: Notes
 :tracks: English=index.rst, Notes=commentary.rst

@@ -1,7 +1,10 @@
 :layout: book
-:order: 1
+:type: chapter
+:order: 2
+:title: I. Introduction & The Augmented Architect
 :nav_title: I. Introduction & The Augmented Architect
 :breadcrumb_title: I. Introduction & The Augmented Architect
+:excerpt: General orientation (1a), the 1962 'Augmented Architect' & his 'clerk' (1a10–1a19), and study objectives (1b).
 :tracks: English=index.rst, Notes=commentary.rst
 
 .. _ahi-01-introduction:

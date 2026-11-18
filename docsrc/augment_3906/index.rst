@@ -1,11 +1,16 @@
 :navigation: header
 :order: 1
 :type: book
+:title: Augmenting Human Intellect
 :nav_title: Augmenting Human Intellect
 :breadcrumb_title: Augmenting Human Intellect
 :layout: book
 :book_title: Augmenting Human Intellect
+:book_subtitle: A Conceptual Framework • SRI Summary Report AFOSR-3223 (October 1962)
 :author: Douglas C. Engelbart
+:featured_image: _static/hero_hlamt.svg
+:featured_image_alt: H-LAM/T Augmentation System
+:excerpt: Complete 1962 Stanford Research Institute report (AUGMENT,3906,) introducing the Augmented Architect, the Computer Clerk, H-LAM/T, and bootstrapping—with canonical Purple Number statement anchors.
 
 .. _augment_3906-index:
 
@@ -23,5 +28,9 @@ Augmenting Human Intellect
    | **NLS Journal Identifier:** ``(AUGMENT,3906,)``
    | **Addressing Discipline:** Canonical hierarchical **Purple Number** statement anchors
 
-.. collection:: augment_3906
+Chapters & Sections
+-------------------
+
+.. collection::
+   :type: chapter
    :sort: order

@@ -1,7 +1,10 @@
 :layout: book
-:order: 4
+:type: chapter
+:order: 5
+:title: IV. Research Recommendations
 :nav_title: IV. Research Recommendations
 :breadcrumb_title: IV. Research Recommendations
+:excerpt: Bootstrapping strategy: equipping the augmentation research laboratory itself with real-time CRT workstations and programmer tools first.
 
 .. _ahi-04-research-recommendations:
 
@@ -9,7 +12,7 @@
 IV. Research Recommendations
 ============================
 
-.. rubric:: Bootstrapping strategy: equipping the augmentation research team itself with real-time CRT workstations first.
+.. rubric:: Bootstrapping strategy: equipping the augmentation research laboratory itself with real-time CRT workstations and programmer tools first.
 
 | **NLS Journal Locator:** ``(AUGMENT,3906,4)``
 | **Statements in Section:** 40 hierarchical Purple Number nodes
