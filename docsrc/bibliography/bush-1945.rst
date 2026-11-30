@@ -1,0 +1,16 @@
+:type: reference
+:author: Vannevar Bush
+:year: 1945
+:citation_key: bush_1945
+:description: Vannevar Bush, "As We May Think", The Atlantic Monthly, 176(1), 101–108 (July 1945).
+
+.. _cite-bush-1945:
+
+As We May Think
+===============
+
+**Vannevar Bush**, *"As We May Think"*, *The Atlantic Monthly*, 176(1), 101–108 (July 1945).
+
+.. citation-formats::
+
+.. backlinks::
