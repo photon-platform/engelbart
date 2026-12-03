@@ -1,8 +1,13 @@
-:navigation: header
-:order: 2
-:nav_title: Augmented Architect
-:breadcrumb_title: The Augmented Architect (1962 → 2026)
+:type: log
+:date: 26.322-101806
+:author: phi ARCHITECT
+:categories: case-study, architecture
+:tags: augmented-architect, mount-angel, clerk, ingetrazo, ahi-1962
+:featured_image: _static/mountangel/studio_01_hillside_hero.png
+:featured_image_alt: 2026 IngeTrazo 3D reconstruction of Alvar Aalto's Mount Angel Abbey Library on the north bluff
+:excerpt: Illustrated scene-by-scene comparison and 14-capability scorecard measuring Engelbart's 1962 "Augmented Architect" prophecy ([1a10]–[1a19]) against the 2026 voice-directed reconstruction of Alvar Aalto's Mount Angel Abbey Library.
 
+.. _ahi-01-commentary:
 .. _augmented-architect-story:
 
 ==========================================================
@@ -80,7 +85,7 @@ Level 3 floor—achieving ``0.68–1.21 px`` sub-pixel RMS alignment across a 35
 hillside drop and emitting SVG overlay proofs for human visual inspection.
 
 .. image:: /_static/mountangel/proof_sheet_05.png
-   :alt: Registeredconstructive vector overlay on Alvar Aalto Sheet 05-a5 centered on Working Point 4
+   :alt: Registered constructive vector overlay on Alvar Aalto Sheet 05-a5 centered on Working Point 4
    :align: center
 
 | *Figure 2 — Constructive SVG vector proof over Sheet 05-a5: radial rays A–E and concentric arcs locked to Working Point #4.*
