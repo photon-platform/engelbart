@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import os
 import sys
 from pathlib import Path
 
@@ -15,8 +14,9 @@ for _extra_path in (
     if _extra_path.exists() and str(_extra_path) not in sys.path:
         sys.path.insert(0, str(_extra_path))
 
-import photon_platform.engelbart as module  # noqa: E402
 from photon_platform.publish.global_conf import *  # noqa: E402, F403
+
+import photon_platform.engelbart as module  # noqa: E402
 
 version = module.__version__
 
@@ -28,7 +28,6 @@ repo_name = "engelbart"
 
 setup_globals(org, org_name, repo, repo_name)  # noqa: F405
 
-# Restrict intersphinx_mapping strictly to offline local inventories present on disk:
 for _key in list(intersphinx_mapping.keys()):  # noqa: F405
     _entry = intersphinx_mapping[_key]  # noqa: F405
     _target = _entry[1] if isinstance(_entry, tuple) and len(_entry) >= 2 else None
@@ -36,15 +35,8 @@ for _key in list(intersphinx_mapping.keys()):  # noqa: F405
     if not (isinstance(_local_file, str) and Path(_local_file).is_file()):
         intersphinx_mapping.pop(_key, None)  # noqa: F405
 
-for _sister in ("nelson", "clerk", "publish", "studio"):
-    if _sister == repo:
-        continue
-    _inv = _WORKSPACE_ROOT / _sister / "docs" / "objects.inv"
-    if _inv.is_file():
-        intersphinx_mapping[_sister] = (  # noqa: F405
-            f"https://photon-platform.github.io/{_sister}",
-            (os.fspath(_inv), None),
-        )
+# Local sibling inventories offline; HTTPS fallback on GitHub Actions CI:
+register_sisters("nelson", "clerk", "publish")  # noqa: F405
 
 html_theme = "foundation"
 site_title = "Douglas C. Engelbart"
