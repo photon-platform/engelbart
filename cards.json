@@ -1213,15 +1213,18 @@
       "type": "person",
       "title": "Theodor Holm Nelson",
       "url": "https://photon-platform.github.io/engelbart/people/nelson.html",
+      "subtitle": "b. 1937",
       "kicker": "PHOTON • engelbart",
-      "description": "Lifelong friend and intellectual counterpart to Douglas Engelbart; coiner of hypertext, hypermedia, and transclusion, and founder of Project Xanadu.",
-      "description_source": "fallback",
+      "description": "Creator of Project Xanadu and ZigZag (zzstructure); author of Computer Lib / Dream Machines (1974) and Literary Machines (1981); coiner of hypertext, hypermedia, transclusion, and intertwingularity.",
+      "description_source": "remote",
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
       "image_alt": "Theodor Holm Nelson",
       "facets": {
         "death_label": "b. 1937",
         "lifespan": "b. 1937",
         "era": "Hypertext & Augmentation",
+        "site_url": "https://photon-platform.github.io/nelson/people/nelson.html",
+        "github_url": "https://github.com/photon-platform/nelson",
         "languages": [
           "English"
         ]
