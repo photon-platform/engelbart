@@ -5,6 +5,7 @@
 :nav_title: III. Examples and Discussion
 :breadcrumb_title: III. Examples and Discussion
 :excerpt: Vannevar Bush's Memex, optical-coincidence slip-card indexing, symbol-structuring evolution, and the fictional 'Joe' dialogue walkthrough.
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-03-examples-and-discussion:
 

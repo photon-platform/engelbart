@@ -5,6 +5,7 @@
 :nav_title: V. Summary
 :breadcrumb_title: V. Summary
 :excerpt: Condensed synthesis of the H-LAM/T hypothesis, capability hierarchy redesign, and guided evolutionary research program.
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-05-summary:
 

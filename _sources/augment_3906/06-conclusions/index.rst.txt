@@ -5,6 +5,7 @@
 :nav_title: VI. Conclusions
 :breadcrumb_title: VI. Conclusions
 :excerpt: Core strategic conclusions on composite human-machine intellectual effectiveness and prototype workstation priorities.
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-06-conclusions:
 

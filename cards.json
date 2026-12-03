@@ -55,19 +55,19 @@
         "ahi-10a"
       ]
     },
-    "augment_3906/01-introduction/commentary": {
-      "id": "augment_3906/01-introduction/commentary",
-      "docname": "augment_3906/01-introduction/commentary",
-      "type": "section",
-      "title": "Commentary: From the 1962 ‘Augmented Architect’ to Mount Angel (2026)",
-      "url": "https://photon-platform.github.io/engelbart/augment_3906/01-introduction/commentary.html",
+    "augment_3906/00-frontmatter/summary": {
+      "id": "augment_3906/00-frontmatter/summary",
+      "docname": "augment_3906/00-frontmatter/summary",
+      "type": "summary",
+      "title": "Abstract & Foreword — Summary & Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/00-frontmatter/summary.html",
       "kicker": "PHOTON • engelbart",
-      "description": "In statements [1a10] through [1a19], Douglas Engelbart chose architecture—not accounting or ballistic tables—as his inaugural concrete picture of an augmented human intellect.",
+      "description": "The opening frontmatter establishes both the intellectual scope and the institutional provenance of Augmenting Human Intellect. Rather than pitching a single piece of computing hardware, Douglas C. Engelbart positions the report as the…",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
-      "image_alt": "Commentary: From the 1962 ‘Augmented Architect’ to Mount Angel (2026)",
+      "image_alt": "Abstract & Foreword — Summary & Breakdown",
       "labels": [
-        "ahi-01-commentary"
+        "ahi-00-frontmatter-summary"
       ]
     },
     "augment_3906/01-introduction/index": {
@@ -108,6 +108,22 @@
         "ahi-1b1c",
         "ahi-1b1d",
         "ahi-1b2"
+      ]
+    },
+    "augment_3906/01-introduction/summary": {
+      "id": "augment_3906/01-introduction/summary",
+      "docname": "augment_3906/01-introduction/summary",
+      "type": "summary",
+      "title": "I. Introduction & The Augmented Architect — Summary & Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/01-introduction/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "Section I performs four strategic tasks before any formal modeling begins: it defines what “augmenting human intellect” actually means ([1a1]), argues why society needs it urgently ([1a2]), makes the vision immediately tangible through…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "I. Introduction & The Augmented Architect — Summary & Breakdown",
+      "labels": [
+        "ahi-01-introduction-summary",
+        "ahi-01-commentary"
       ]
     },
     "augment_3906/02-conceptual-framework/index": {
@@ -249,6 +265,21 @@
         "ahi-2c5g3",
         "ahi-2c5g4",
         "ahi-2c5g5"
+      ]
+    },
+    "augment_3906/02-conceptual-framework/summary": {
+      "id": "augment_3906/02-conceptual-framework/summary",
+      "docname": "augment_3906/02-conceptual-framework/summary",
+      "type": "summary",
+      "title": "II. Conceptual Framework (H-LAM/T) — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/02-conceptual-framework/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "Section II is the theoretical backbone of Augmenting Human Intellect. Engelbart dismantles the illusion that intelligence is a monolithic spark locked inside a skull or a computer chip. Instead, he models human problem-solving as a…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "II. Conceptual Framework (H-LAM/T) — Summary & Topic Breakdown",
+      "labels": [
+        "ahi-02-conceptual-framework-summary"
       ]
     },
     "augment_3906/03-examples-and-discussion/index": {
@@ -462,6 +493,21 @@
         "ahi-3d"
       ]
     },
+    "augment_3906/03-examples-and-discussion/summary": {
+      "id": "augment_3906/03-examples-and-discussion/summary",
+      "docname": "augment_3906/03-examples-and-discussion/summary",
+      "type": "summary",
+      "title": "III. Examples and Discussion — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/03-examples-and-discussion/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "Accounting for nearly half of the entire report (196 of 441 statements), Section III turns Section II’s abstract H-LAM/T System framework into concrete operational imagery ([3a1]–[3a3]). Part A traces the lineage from Vannevar Bush’s 1945…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "III. Examples and Discussion — Summary & Topic Breakdown",
+      "labels": [
+        "ahi-03-examples-and-discussion-summary"
+      ]
+    },
     "augment_3906/04-research-recommendations/index": {
       "id": "augment_3906/04-research-recommendations/index",
       "docname": "augment_3906/04-research-recommendations/index",
@@ -517,6 +563,21 @@
         "ahi-4g10"
       ]
     },
+    "augment_3906/04-research-recommendations/summary": {
+      "id": "augment_3906/04-research-recommendations/summary",
+      "docname": "augment_3906/04-research-recommendations/summary",
+      "type": "summary",
+      "title": "IV. Research Recommendations — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/04-research-recommendations/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "Section IV transforms the H-LAM/T hypothesis into an operational bootstrapping strategy. Instead of waiting for mature theory or perfect time-sharing hardware, Engelbart proposes an empirical, total-system laboratory that augments…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "IV. Research Recommendations — Summary & Topic Breakdown",
+      "labels": [
+        "ahi-04-research-recommendations-summary"
+      ]
+    },
     "augment_3906/05-summary/index": {
       "id": "augment_3906/05-summary/index",
       "docname": "augment_3906/05-summary/index",
@@ -542,6 +603,21 @@
         "ahi-5a4"
       ]
     },
+    "augment_3906/05-summary/summary": {
+      "id": "augment_3906/05-summary/summary",
+      "docname": "augment_3906/05-summary/summary",
+      "type": "summary",
+      "title": "V. Summary — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/05-summary/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "In Section V, Engelbart compresses the entire report into 10 tightly nested Purple Number statements ([5a]–[5a4]). Its hierarchical shape exemplifies the exact four-pillar architecture governing the treatise.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "V. Summary — Summary & Topic Breakdown",
+      "labels": [
+        "ahi-05-summary-summary"
+      ]
+    },
     "augment_3906/06-conclusions/index": {
       "id": "augment_3906/06-conclusions/index",
       "docname": "augment_3906/06-conclusions/index",
@@ -560,6 +636,21 @@
         "ahi-6c",
         "ahi-6d",
         "ahi-6e"
+      ]
+    },
+    "augment_3906/06-conclusions/summary": {
+      "id": "augment_3906/06-conclusions/summary",
+      "docname": "augment_3906/06-conclusions/summary",
+      "type": "summary",
+      "title": "VI. Conclusions — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/06-conclusions/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "In five concentrated statements ([6a]–[6e]), Engelbart pivots from technical analysis to a direct strategic plea to researchers, sponsors, and scientific leadership: problem-solving capacity is civilization’s supreme meta-resource…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "VI. Conclusions — Summary & Topic Breakdown",
+      "labels": [
+        "ahi-06-conclusions-summary"
       ]
     },
     "augment_3906/07-endnotes-and-references/index": {
@@ -614,6 +705,21 @@
         "ahi-11e"
       ]
     },
+    "augment_3906/07-endnotes-and-references/summary": {
+      "id": "augment_3906/07-endnotes-and-references/summary",
+      "docname": "augment_3906/07-endnotes-and-references/summary",
+      "type": "summary",
+      "title": "Endnotes, References & Illustrations — Summary & Lineage Map",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/07-endnotes-and-references/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "Far from an afterthought, AHI’s closing apparatus ([7a1]–[11e]) maps the exact interdisciplinary genome from which Engelbart synthesized his 1962 framework—bridging cybernetics, linguistic relativity, faceted library classification…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image_alt": "Endnotes, References & Illustrations — Summary & Lineage Map",
+      "labels": [
+        "ahi-07-endnotes-and-references-summary"
+      ]
+    },
     "augment_3906/index": {
       "id": "augment_3906/index",
       "docname": "augment_3906/index",
@@ -632,6 +738,22 @@
       },
       "labels": [
         "augment_3906-index"
+      ]
+    },
+    "augment_3906/summary": {
+      "id": "augment_3906/summary",
+      "docname": "augment_3906/summary",
+      "type": "summary",
+      "title": "Augmenting Human Intellect — Summary & Topic Map",
+      "url": "https://photon-platform.github.io/engelbart/augment_3906/summary.html",
+      "kicker": "PHOTON • engelbart",
+      "description": "In Augmenting Human Intellect: A Conceptual Framework (AFOSR-3223 / AUGMENT,3906,), Douglas C. Engelbart formulates an engineering discipline for raising human intellectual effectiveness on complex problems—not by trying to replace the…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image": "https://photon-platform.github.io/engelbart/_static/hero_hlamt.svg",
+      "image_alt": "H-LAM/T Augmentation System",
+      "labels": [
+        "augment_3906-summary"
       ]
     },
     "augmented_architect/index": {
@@ -1338,7 +1460,7 @@
     "ahi-00-frontmatter": "augment_3906/00-frontmatter/index",
     "ahi-9a": "augment_3906/00-frontmatter/index",
     "ahi-10a": "augment_3906/00-frontmatter/index",
-    "ahi-01-commentary": "augment_3906/01-introduction/commentary",
+    "ahi-00-frontmatter-summary": "augment_3906/00-frontmatter/summary",
     "ahi-01-introduction": "augment_3906/01-introduction/index",
     "ahi-1a1": "augment_3906/01-introduction/index",
     "ahi-1a2": "augment_3906/01-introduction/index",
@@ -1365,6 +1487,8 @@
     "ahi-1b1c": "augment_3906/01-introduction/index",
     "ahi-1b1d": "augment_3906/01-introduction/index",
     "ahi-1b2": "augment_3906/01-introduction/index",
+    "ahi-01-introduction-summary": "augment_3906/01-introduction/summary",
+    "ahi-01-commentary": "augment_3906/01-introduction/summary",
     "ahi-02-conceptual-framework": "augment_3906/02-conceptual-framework/index",
     "ahi-2a1": "augment_3906/02-conceptual-framework/index",
     "ahi-2a2": "augment_3906/02-conceptual-framework/index",
@@ -1492,6 +1616,7 @@
     "ahi-2c5g3": "augment_3906/02-conceptual-framework/index",
     "ahi-2c5g4": "augment_3906/02-conceptual-framework/index",
     "ahi-2c5g5": "augment_3906/02-conceptual-framework/index",
+    "ahi-02-conceptual-framework-summary": "augment_3906/02-conceptual-framework/summary",
     "ahi-03-examples-and-discussion": "augment_3906/03-examples-and-discussion/index",
     "ahi-3a1": "augment_3906/03-examples-and-discussion/index",
     "ahi-3a2": "augment_3906/03-examples-and-discussion/index",
@@ -1689,6 +1814,7 @@
     "ahi-3b10u": "augment_3906/03-examples-and-discussion/index",
     "ahi-3c": "augment_3906/03-examples-and-discussion/index",
     "ahi-3d": "augment_3906/03-examples-and-discussion/index",
+    "ahi-03-examples-and-discussion-summary": "augment_3906/03-examples-and-discussion/summary",
     "ahi-04-research-recommendations": "augment_3906/04-research-recommendations/index",
     "ahi-4a1": "augment_3906/04-research-recommendations/index",
     "ahi-4a2": "augment_3906/04-research-recommendations/index",
@@ -1730,6 +1856,7 @@
     "ahi-4g8": "augment_3906/04-research-recommendations/index",
     "ahi-4g9": "augment_3906/04-research-recommendations/index",
     "ahi-4g10": "augment_3906/04-research-recommendations/index",
+    "ahi-04-research-recommendations-summary": "augment_3906/04-research-recommendations/summary",
     "ahi-05-summary": "augment_3906/05-summary/index",
     "ahi-5a": "augment_3906/05-summary/index",
     "ahi-5a1": "augment_3906/05-summary/index",
@@ -1741,12 +1868,14 @@
     "ahi-5a2e": "augment_3906/05-summary/index",
     "ahi-5a3": "augment_3906/05-summary/index",
     "ahi-5a4": "augment_3906/05-summary/index",
+    "ahi-05-summary-summary": "augment_3906/05-summary/summary",
     "ahi-06-conclusions": "augment_3906/06-conclusions/index",
     "ahi-6a": "augment_3906/06-conclusions/index",
     "ahi-6b": "augment_3906/06-conclusions/index",
     "ahi-6c": "augment_3906/06-conclusions/index",
     "ahi-6d": "augment_3906/06-conclusions/index",
     "ahi-6e": "augment_3906/06-conclusions/index",
+    "ahi-06-conclusions-summary": "augment_3906/06-conclusions/summary",
     "ahi-07-endnotes-and-references": "augment_3906/07-endnotes-and-references/index",
     "ahi-7a1": "augment_3906/07-endnotes-and-references/index",
     "ahi-7b1": "augment_3906/07-endnotes-and-references/index",
@@ -1785,7 +1914,9 @@
     "ahi-11c": "augment_3906/07-endnotes-and-references/index",
     "ahi-11d": "augment_3906/07-endnotes-and-references/index",
     "ahi-11e": "augment_3906/07-endnotes-and-references/index",
+    "ahi-07-endnotes-and-references-summary": "augment_3906/07-endnotes-and-references/summary",
     "augment_3906-index": "augment_3906/index",
+    "augment_3906-summary": "augment_3906/summary",
     "augmented-architect-story": "augmented_architect/index",
     "cite-augment-132082": "bibliography/augment-132082",
     "cite-augment-132811": "bibliography/augment-132811",
