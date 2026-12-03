@@ -1,0 +1,74 @@
+src.photon_platform.engelbart.systems
+=====================================
+
+.. py:module:: src.photon_platform.engelbart.systems
+
+.. autoapi-nested-parse::
+
+   Taxonomy of Douglas Engelbart's information-organization and bootstrapping systems.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.engelbart.systems.AugmentationSystemSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.engelbart.systems.get_engelbart_systems
+
+
+Module Contents
+---------------
+
+.. py:class:: AugmentationSystemSpec
+
+   Architectural descriptor for one of Engelbart's knowledge-organization systems.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: era
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: primary_locus
+      :type:  str
+
+
+   .. py:attribute:: unit_of_thought
+      :type:  str
+
+
+   .. py:attribute:: addressing_model
+      :type:  str
+
+
+   .. py:attribute:: viewing_and_linking
+      :type:  str
+
+
+   .. py:attribute:: photon_counterpart
+      :type:  str
+
+
+.. py:function:: get_engelbart_systems() -> tuple[AugmentationSystemSpec, ...]
+
+   Return the chronological taxonomy of Engelbart's knowledge-organization systems.
+
+   :returns: Immutable tuple of :class:`AugmentationSystemSpec` definitions.
+
+

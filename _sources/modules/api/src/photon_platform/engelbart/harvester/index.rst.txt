@@ -1,0 +1,46 @@
+src.photon_platform.engelbart.harvester
+=======================================
+
+.. py:module:: src.photon_platform.engelbart.harvester
+
+.. autoapi-nested-parse::
+
+   Harvester and catalog builder for bringing down the dougengelbart.org corpus.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.engelbart.harvester.harvest_dougengelbart_archive
+   src.photon_platform.engelbart.harvester.build_archive_rst
+
+
+Module Contents
+---------------
+
+.. py:function:: harvest_dougengelbart_archive(repo_root: pathlib.Path, *, force: bool = False, max_workers: int = 6) -> tuple[list[src.photon_platform.engelbart.catalog.EngelbartWork], list[src.photon_platform.engelbart.catalog.SitePageRecord]]
+
+   Download and catalog ``dougengelbart.org`` publications, PDFs, manuals, and site map.
+
+   :param repo_root: Root directory of ``photon-platform/engelbart``.
+   :param force: Re-download files even if already cached under ``resources/mirror/``.
+   :param max_workers: Concurrent HTTP download worker count.
+
+   :returns: Tuple ``(works, site_pages)`` written to ``resources/works_catalog.json``
+             and ``resources/site_catalog.json``.
+
+
+.. py:function:: build_archive_rst(works: list[src.photon_platform.engelbart.catalog.EngelbartWork], site_pages: list[src.photon_platform.engelbart.catalog.SitePageRecord], repo_root: pathlib.Path) -> pathlib.Path
+
+   Generate ``docsrc/archive/index.rst`` displaying the full harvested Engelbart catalog.
+
+   :param works: Cataloged primary works.
+   :param site_pages: Mirrored conceptual, manual, and site-map pages.
+   :param repo_root: Root directory of ``photon-platform/engelbart``.
+
+   :returns: Path to the generated ``docsrc/archive/index.rst`` file.
+
+

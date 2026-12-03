@@ -1,0 +1,11 @@
+src.photon_platform.engelbart.__main__
+======================================
+
+.. py:module:: src.photon_platform.engelbart.__main__
+
+.. autoapi-nested-parse::
+
+   Module execution entry point for ``python -m photon_platform.engelbart``.
+
+
+

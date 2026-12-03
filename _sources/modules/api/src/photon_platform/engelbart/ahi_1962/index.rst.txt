@@ -1,0 +1,65 @@
+src.photon_platform.engelbart.ahi_1962
+======================================
+
+.. py:module:: src.photon_platform.engelbart.ahi_1962
+
+.. autoapi-nested-parse::
+
+   Parser and Book Codex builder for Engelbart's 1962 Augmenting Human Intellect (AUGMENT,3906,).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.engelbart.ahi_1962.AHI_SECTIONS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.engelbart.ahi_1962.count_purple_statements
+   src.photon_platform.engelbart.ahi_1962.parse_augment_html_statements
+   src.photon_platform.engelbart.ahi_1962.build_ahi_codex_rst
+
+
+Module Contents
+---------------
+
+.. py:data:: AHI_SECTIONS
+   :type:  tuple[tuple[str, tuple[str, ...], str, str], ...]
+   :value: (('00-frontmatter', ('0', '9', '10'), 'Abstract & Foreword', 'Original October 1962 SRI Summary...
+
+
+.. py:function:: count_purple_statements(html_text: str) -> int
+
+   Count distinct hierarchical Purple Number anchors in an HTML document.
+
+   :param html_text: Raw HTML content from ``dougengelbart.org``.
+
+   :returns: Count of unique statement identifiers (e.g. ``1a1``, ``2b3``).
+
+
+.. py:function:: parse_augment_html_statements(html_text: str) -> list[src.photon_platform.engelbart.catalog.StatementNode]
+
+   Parse ordered Purple Number statements from an AUGMENT HTML publication.
+
+   :param html_text: Raw HTML string of ``augment-3906.html`` or sibling ``pubs/*.html``.
+
+   :returns: Ordered list of :class:`StatementNode` items.
+
+
+.. py:function:: build_ahi_codex_rst(statements: list[src.photon_platform.engelbart.catalog.StatementNode], repo_root: pathlib.Path) -> list[pathlib.Path]
+
+   Write ``statements.json`` and multi-chapter ``:layout: book`` RST files for AHI (1962).
+
+   :param statements: Parsed :class:`StatementNode` list from ``augment-3906.html``.
+   :param repo_root: Root path of ``photon-platform/engelbart``.
+
+   :returns: List of generated file paths.
+
+
