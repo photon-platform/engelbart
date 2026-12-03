@@ -2,6 +2,6 @@
   "edition": "augment_3906",
   "title": "Augmenting Human Intellect",
   "author": "Douglas C. Engelbart",
-  "tracks": ["en", "source", "notes"],
+  "tracks": ["paper", "summary"],
   "sections": []
 }

@@ -5,6 +5,7 @@
 :nav_title: Augmenting Human Intellect
 :breadcrumb_title: Augmenting Human Intellect
 :layout: book
+:tracks: Paper: index | Summary: summary
 :book_title: Augmenting Human Intellect
 :book_subtitle: A Conceptual Framework • SRI Summary Report AFOSR-3223 (October 1962)
 :author: Douglas C. Engelbart

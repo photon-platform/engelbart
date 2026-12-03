@@ -5,6 +5,7 @@
 :nav_title: II. Conceptual Framework (H-LAM/T)
 :breadcrumb_title: II. Conceptual Framework (H-LAM/T)
 :excerpt: Augmentation means, process & repertoire hierarchies, executive capability, synergism, and detailed H-LAM/T system architecture.
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-02-conceptual-framework:
 

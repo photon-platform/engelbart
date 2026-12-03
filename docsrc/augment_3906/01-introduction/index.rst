@@ -5,7 +5,7 @@
 :nav_title: I. Introduction & The Augmented Architect
 :breadcrumb_title: I. Introduction & The Augmented Architect
 :excerpt: General orientation (1a), the 1962 'Augmented Architect' & his 'clerk' (1a10–1a19), and study objectives (1b).
-:tracks: English=index.rst, Notes=commentary.rst
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-01-introduction:
 

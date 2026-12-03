@@ -5,6 +5,7 @@
 :nav_title: IV. Research Recommendations
 :breadcrumb_title: IV. Research Recommendations
 :excerpt: Bootstrapping strategy: equipping the augmentation research laboratory itself with real-time CRT workstations and programmer tools first.
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-04-research-recommendations:
 

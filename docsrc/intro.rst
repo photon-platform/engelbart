@@ -19,8 +19,8 @@ Explore the Archive
 -------------------
 
 - :ref:`Augmenting Human Intellect (1962 Codex) <augment_3906-index>` — Complete
-  hierarchical statement edition preserving canonical **Purple Numbers** alongside
-  2026 architectural commentary.
+  hierarchical statement edition preserving canonical **Purple Numbers** on the
+  **Paper** track alongside a parallel **Summary** & topic-breakdown track.
 - :ref:`The Augmented Architect: 1962 Prophecy Meets Mount Angel <augmented-architect-story>` —
   Illustrated scene-by-scene comparison and **14-Capability Scorecard** measuring
   Engelbart's 1962 predictions against the 2026 voice-directed reconstruction of

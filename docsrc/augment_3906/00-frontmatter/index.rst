@@ -5,6 +5,7 @@
 :nav_title: Abstract & Foreword
 :breadcrumb_title: Abstract & Foreword
 :excerpt: Original October 1962 SRI Summary Report abstract (9) and foreword (10) for Contract AF 49(638)-1024.
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-00-frontmatter:
 

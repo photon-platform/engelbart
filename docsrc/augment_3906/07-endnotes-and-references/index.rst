@@ -5,6 +5,7 @@
 :nav_title: Endnotes, References & Illustrations
 :breadcrumb_title: Endnotes, References & Illustrations
 :excerpt: Authorial notes (7), cited 1945–1962 literature including Bush and Licklider (8), and list of figures (11).
+:tracks: Paper: index | Summary: summary
 
 .. _ahi-07-endnotes-and-references:
 
