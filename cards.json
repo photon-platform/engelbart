@@ -122,8 +122,7 @@
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
       "image_alt": "I. Introduction & The Augmented Architect — Summary & Breakdown",
       "labels": [
-        "ahi-01-introduction-summary",
-        "ahi-01-commentary"
+        "ahi-01-introduction-summary"
       ]
     },
     "augment_3906/02-conceptual-framework/index": {
@@ -756,22 +755,6 @@
         "augment_3906-summary"
       ]
     },
-    "augmented_architect/index": {
-      "id": "augmented_architect/index",
-      "docname": "augmented_architect/index",
-      "type": "article",
-      "title": "The Augmented Architect: 1962 Prophecy Meets Mount Angel",
-      "url": "https://photon-platform.github.io/engelbart/augmented_architect/",
-      "kicker": "PHOTON • engelbart",
-      "description": "In October 1962, at Stanford Research Institute in Menlo Park, thirty-seven-year-old Douglas C. Engelbart reached paragraph [1a10] of Augmenting Human Intellect: A Conceptual Framework (AFOSR-3223 / (AUGMENT,3906,)). After nine paragraphs…",
-      "description_source": "fallback",
-      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
-      "image": "https://photon-platform.github.io/engelbart/_static/mountangel/studio_01_hillside_hero.png",
-      "image_alt": "2026 IngeTrazo 3D reconstruction of Alvar Aalto's Mount Angel Abbey Library on the north bluff",
-      "labels": [
-        "augmented-architect-story"
-      ]
-    },
     "bibliography/augment-132082": {
       "id": "bibliography/augment-132082",
       "docname": "bibliography/augment-132082",
@@ -1068,6 +1051,38 @@
         ]
       }
     },
+    "log/26.322-101806/index": {
+      "id": "log/26.322-101806/index",
+      "docname": "log/26.322-101806/index",
+      "type": "log",
+      "title": "The Augmented Architect: 1962 Prophecy Meets Mount Angel",
+      "url": "https://photon-platform.github.io/engelbart/log/26.322-101806/",
+      "kicker": "PHOTON • engelbart",
+      "description": "Illustrated scene-by-scene comparison and 14-capability scorecard measuring Engelbart’s 1962 “Augmented Architect” prophecy ([1a10]–[1a19]) against the 2026 voice-directed reconstruction of Alvar Aalto’s Mount Angel Abbey Library.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
+      "image": "https://photon-platform.github.io/engelbart/_static/mountangel/studio_01_hillside_hero.png",
+      "image_alt": "2026 IngeTrazo 3D reconstruction of Alvar Aalto’s Mount Angel Abbey Library on the north bluff",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.322-101806",
+        "tags": [
+          "augmented-architect",
+          "mount-angel",
+          "clerk",
+          "ingetrazo",
+          "ahi-1962"
+        ],
+        "categories": [
+          "case-study",
+          "architecture"
+        ]
+      },
+      "labels": [
+        "ahi-01-commentary",
+        "augmented-architect-story"
+      ]
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -1078,7 +1093,8 @@
       "description": "Chronological development and research log for photon_platform.engelbart.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
-      "image_alt": "Log"
+      "image": "https://photon-platform.github.io/engelbart/_static/mountangel/studio_01_hillside_hero.png",
+      "image_alt": "2026 IngeTrazo 3D reconstruction of Alvar Aalto’s Mount Angel Abbey Library on the north bluff"
     },
     "modules/api/src/photon_platform/engelbart/__main__/index": {
       "id": "modules/api/src/photon_platform/engelbart/__main__/index",
@@ -1488,7 +1504,6 @@
     "ahi-1b1d": "augment_3906/01-introduction/index",
     "ahi-1b2": "augment_3906/01-introduction/index",
     "ahi-01-introduction-summary": "augment_3906/01-introduction/summary",
-    "ahi-01-commentary": "augment_3906/01-introduction/summary",
     "ahi-02-conceptual-framework": "augment_3906/02-conceptual-framework/index",
     "ahi-2a1": "augment_3906/02-conceptual-framework/index",
     "ahi-2a2": "augment_3906/02-conceptual-framework/index",
@@ -1917,7 +1932,6 @@
     "ahi-07-endnotes-and-references-summary": "augment_3906/07-endnotes-and-references/summary",
     "augment_3906-index": "augment_3906/index",
     "augment_3906-summary": "augment_3906/summary",
-    "augmented-architect-story": "augmented_architect/index",
     "cite-augment-132082": "bibliography/augment-132082",
     "cite-augment-132811": "bibliography/augment-132811",
     "cite-augment-133181": "bibliography/augment-133181",
@@ -1927,6 +1941,8 @@
     "cite-augment-3954": "bibliography/augment-3954",
     "cite-bush-1945": "bibliography/bush-1945",
     "bibliography": "bibliography/index",
+    "ahi-01-commentary": "log/26.322-101806/index",
+    "augmented-architect-story": "log/26.322-101806/index",
     "mother-of-all-demos": "mother_of_all_demos/index",
     "person-bush": "people/bush",
     "person-engelbart": "people/engelbart",

@@ -113,38 +113,11 @@ cognitive partnership with the computer :term:`Clerk`:
      - The computer's greatest leverage is not merely arithmetic, but manipulating symbolized
        concepts—English prose, pictographs, logic, and geometry—for *every* knowledge worker.
 
-.. _ahi-01-commentary:
-
-1962 Prophecy to 2026 Concordance: Mount Angel Abbey Library
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Six decades later, :ref:`[1a10] <ahi-1a10>`–:ref:`[1a19] <ahi-1a19>` maps almost line-for-line
-onto **phi ARCHITECT's** voice-directed workflow:
-
-1. **The Workstation & the "Clerk" (:ref:`[1a11] <ahi-1a11>`)**: Engelbart's naming of the
-   computer partner as the architect's **"clerk"** is the direct etymological source of
-   ``photon-platform/clerk``. Where 1962 envisioned a one-handed chord keyset and light pen,
-   2026 executive dialogue operates through spoken natural language coupled to specialized agent
-   skills.
-2. **Steep Hillside Contours & Survey Datum (:ref:`[1a12] <ahi-1a12>`–:ref:`[1a13] <ahi-1a13>`)**:
-   In ``phiarchitect/mountangel``, Alvar Aalto's 1970 Mount Angel Abbey Library—stepping down the
-   north bluff—was registered from 47 archival drawing sheets onto a single 3D origin (Working
-   Point #4 on Level 3, grid line 6) with automated SVG overlay proofs.
-3. **Parametric Slabs, Curved Surfaces & Catalog Recall (:ref:`[1a14] <ahi-1a14>`–:ref:`[1a15] <ahi-1a15>`)**:
-   Modular Python builders in **IngeTrazo** generated a watertight 134,737-face assembly across
-   site terrain, retaining walls, fan-shaped reading room, sloped roof tiers, and north daylight
-   scoop in two days.
-4. **Interior Slices, Custom Fixtures & Midsummer Sun Angles (:ref:`[1a16] <ahi-1a16>`)**:
-   The Mount Angel WebGL2 model provides live architectural section cuts, custom Artek seating
-   and parapet mushroom lamps modeled from photographs, and continuous day/hour sun-path
-   simulation.
-5. **The Living Design Manual (:ref:`[1a18] <ahi-1a18>`)**: Geometry and its interlinked
-   *"thought structure"* ship together as a zero-install browser archive and printable Abbey
-   visitor guide.
-
 .. seealso::
 
-   Read the full illustrated case study and 14-capability audit in
+   For a scene-by-scene 2026 field study and 14-capability scorecard measuring
+   :ref:`[1a10] <ahi-1a10>`–:ref:`[1a19] <ahi-1a19>` against the voice-directed architectural
+   reconstruction of Alvar Aalto's Mount Angel Abbey Library, see the companion log entry
    :ref:`The Augmented Architect: 1962 Prophecy Meets Mount Angel <augmented-architect-story>`.
 
 B. Objective of the Study & Four Framework Specifications (``1b1``–``1b2``)
