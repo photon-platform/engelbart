@@ -12,6 +12,9 @@
 :featured_image: _static/hero_hlamt.svg
 :featured_image_alt: H-LAM/T Augmentation System
 :excerpt: Complete 1962 Stanford Research Institute report (AUGMENT,3906,) introducing the Augmented Architect, the Computer Clerk, H-LAM/T, and bootstrapping—with canonical Purple Number statement anchors.
+:card_image: ../_static/hero_hlamt.svg
+:media_style: vector
+:kicker: SRI Summary Report · AFOSR-3223 · October 1962 · AUGMENT,3906
 
 .. _augment_3906-index:
 

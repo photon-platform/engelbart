@@ -1,5 +1,5 @@
 :navigation: header
-:order: 6
+:order: 10
 :nav_title: People
 :description: Pioneers, SRI ARC collaborators, and intellectual lineage behind Douglas Engelbart's Augmentation Research Center.
 
