@@ -727,11 +727,13 @@
       "url": "https://photon-platform.github.io/engelbart/augment_3906/",
       "subtitle": "A Conceptual Framework • SRI Summary Report AFOSR-3223 (October 1962)",
       "kicker": "PHOTON • engelbart",
+      "hero_kicker": "SRI Summary Report · AFOSR-3223 · October 1962 · AUGMENT,3906",
       "description": "Complete 1962 Stanford Research Institute report (AUGMENT,3906,) introducing the Augmented Architect, the Computer Clerk, H-LAM/T, and bootstrapping—with canonical Purple Number statement anchors.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
       "image": "https://photon-platform.github.io/engelbart/_static/hero_hlamt.svg",
       "image_alt": "H-LAM/T Augmentation System",
+      "media_style": "vector",
       "facets": {
         "author": "Douglas C. Engelbart"
       },
@@ -1062,6 +1064,12 @@
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
       "image": "https://photon-platform.github.io/engelbart/_static/mountangel/studio_01_hillside_hero.png",
+      "image_thumb": "https://photon-platform.github.io/engelbart/_thumbs/studio_01_hillside_hero_thumb_1a9d4d2ed5.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://photon-platform.github.io/engelbart/_thumbs/studio_01_hillside_hero_hero_d7e2df59c4.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
       "image_alt": "2026 IngeTrazo 3D reconstruction of Alvar Aalto’s Mount Angel Abbey Library on the north bluff",
       "facets": {
         "author": "phi ARCHITECT",
@@ -1094,6 +1102,12 @@
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/engelbart/_static/logo.png",
       "image": "https://photon-platform.github.io/engelbart/_static/mountangel/studio_01_hillside_hero.png",
+      "image_thumb": "https://photon-platform.github.io/engelbart/_thumbs/studio_01_hillside_hero_thumb_1a9d4d2ed5.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://photon-platform.github.io/engelbart/_thumbs/studio_01_hillside_hero_hero_d7e2df59c4.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
       "image_alt": "2026 IngeTrazo 3D reconstruction of Alvar Aalto’s Mount Angel Abbey Library on the north bluff"
     },
     "modules/api/src/photon_platform/engelbart/__main__/index": {
